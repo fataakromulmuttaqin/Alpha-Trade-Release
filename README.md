@@ -14,10 +14,10 @@
 |---|---|
 | **`hft_alpha_trade.exe`** | Aplikasi utama (Windows 64-bit, dependency sudah dibundel) |
 | **`INSTALL_HFT.bat`** | Installer/checker Python, pip, dan requirements (`MetaTrader5`, `numpy`, `cryptography`) |
-| `START_HFT.bat` | Launcher aplikasi |
-| `Setup-Telegram.bat` | Buka layar setup Telegram |
 | `version.json` | Metadata versi untuk auto-update |
 | `screenshot_*.png` | Dokumentasi tampilan |
+
+> Cukup **2 file utama**: `hft_alpha_trade.exe` + `INSTALL_HFT.bat`. File lain hanya metadata dan dokumentasi.
 
 ---
 
@@ -104,8 +104,11 @@ Double-click **`INSTALL_HFT.bat`**.
 
 ### 3. Jalankan aplikasi
 
-- Double-click **`START_HFT.bat`**, atau
-- Double-click **`hft_alpha_trade.exe`**
+- Double-click **`hft_alpha_trade.exe`**.
+- Kalau ingin melihat pesan error saat start, buka Command Prompt di folder ini lalu jalankan:
+  ```bat
+  hft_alpha_trade.exe
+  ```
 
 ### 4. Lisensi (first run)
 
@@ -125,7 +128,10 @@ Setelah lisensi, layar setup Telegram muncul. Boleh dilewati dengan Enter.
 - Isi **Token Bot**, **Chat ID**, dan **User ID**.
 - Input kosong = nilai lama dipertahankan; nilai baru otomatis menggantikan.
 - Token diketik tersembunyi (paste tetap bisa).
-- Bisa dibuka lagi kapan saja dengan tombol **`G`** di dashboard atau **`Setup-Telegram.bat`**.
+- Bisa dibuka lagi kapan saja dengan tombol **`G`** di dashboard, atau:
+  ```bat
+  hft_alpha_trade.exe --telegram-setup
+  ```
 
 ![Telegram setup](screenshot_telegram.png)
 
@@ -255,7 +261,7 @@ Rilis publik pertama:
 |---|---|
 | **`10027` / AutoTrading OFF** | Aktifkan Algo Trading di MT5 (`Ctrl+E`). Bot pause dan lanjut otomatis. |
 | **Jendela terasa macet** | `Alt+Space` → `N` (minimize) / `M` (move), atau `Win+Down`. `F11` fullscreen di Windows Terminal. QuickEdit otomatis dimatikan saat dashboard. |
-| **Telegram tidak mengirim** | Jalankan `/start` ke bot, pastikan Chat ID dan User ID benar. Setup ulang dengan `G` / `Setup-Telegram.bat`. |
+| **Telegram tidak mengirim** | Jalankan `/start` ke bot, pastikan Chat ID dan User ID benar. Setup ulang dengan `G` atau `hft_alpha_trade.exe --telegram-setup`. |
 | **Lisensi ditolak** | Cek masa berlaku, akun MT5, dan jam PC (set otomatis). |
 | **Simbol tidak muncul** | Hanya simbol dengan `trade_mode = FULL` yang ditampilkan. Cek *Specification* di MT5. |
 | **Update gagal** | Tutup aplikasi, pastikan folder bisa ditulis, lalu jalankan ulang. Atau unduh exe terbaru manual dari repo. |
