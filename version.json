@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
   "released": "2026-12-05",
-  "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Public/main/hft_alpha_trade.exe",
-  "sha256": "B5DEB566167D17FEAD639A8ADE674C743B7EBF9BD1D44D84E9A4786F70D298BC",
+  "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/main/hft_alpha_trade.exe",
+  "sha256": "68CB41215AD94481792C4ED5D640E016D9E6209F69EBC271F4FF7D25361D368A",
   "notes": [
     "Rilis publik pertama HFT-Alpha-Trade V1.0.",
     "Human-paced M1 scalping + H1 bias + regime filter (ADX, slope, chop).",
