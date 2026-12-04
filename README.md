@@ -6,7 +6,7 @@
 
 > Distribusi dalam bentuk **executable Windows** — source code tidak disertakan.
 
-![Dashboard HFT-Alpha-Trade](screenshot_ui.png)
+![Dashboard HFT-Alpha-Trade](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/screenshot_ui.png)
 
 ## Isi repo
 
@@ -15,7 +15,6 @@
 | **`hft_alpha_trade.exe`** | Aplikasi utama (Windows 64-bit, dependency sudah dibundel) |
 | **`INSTALL_HFT.bat`** | Installer/checker Python, pip, dan requirements (`MetaTrader5`, `numpy`, `cryptography`) |
 | `version.json` | Metadata versi untuk auto-update |
-| `screenshot_*.png` | Dokumentasi tampilan |
 
 > Cukup **2 file utama**: `hft_alpha_trade.exe` + `INSTALL_HFT.bat`. File lain hanya metadata dan dokumentasi.
 
@@ -119,7 +118,7 @@ Layar pertama adalah input lisensi:
 3. Key disimpan lokal; run berikutnya tidak menanyakan lagi.
 4. Dashboard menampilkan cuplikan key tersensor + sisa masa berlaku.
 
-![License screen](screenshot_license.png)
+![License screen](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/screenshot_license.png)
 
 ### 5. Setup Telegram (opsional, first run)
 
@@ -133,7 +132,7 @@ Setelah lisensi, layar setup Telegram muncul. Boleh dilewati dengan Enter.
   hft_alpha_trade.exe --telegram-setup
   ```
 
-![Telegram setup](screenshot_telegram.png)
+![Telegram setup](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/screenshot_telegram.png)
 
 ### 6. Pilih pair
 
