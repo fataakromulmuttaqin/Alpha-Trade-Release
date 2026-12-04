@@ -1,10 +1,23 @@
-# HFT-Alpha-Trade
+﻿# HFT-Alpha-Trade
 
 **Scalper MT5 human-paced dengan guardrails berlapis, regime filter, dan remote control Telegram.**
+
+**Versi 1.0** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows** — source code tidak disertakan.
 
 ![Dashboard HFT-Alpha-Trade](screenshot_ui.png)
+
+## Isi repo
+
+| File | Fungsi |
+|---|---|
+| **`hft_alpha_trade.exe`** | Aplikasi utama (Windows 64-bit, dependency sudah dibundel) |
+| **`INSTALL_HFT.bat`** | Installer/checker Python, pip, dan requirements (`MetaTrader5`, `numpy`, `cryptography`) |
+| `START_HFT.bat` | Launcher aplikasi |
+| `Setup-Telegram.bat` | Buka layar setup Telegram |
+| `version.json` | Metadata versi untuk auto-update |
+| `screenshot_*.png` | Dokumentasi tampilan |
 
 ---
 
@@ -18,6 +31,7 @@
 - **Remote Telegram.** Report otomatis tiap jam, `/status`, `/arm`, `/standby`, `/report`, `/trades`, `/stats`, `/positions`.
 - **UI CLI yang nyaman.** 5 tema, panel posisi + log, tampilan log penuh, tombol sesi, close-all, dan setup Telegram langsung dari dashboard.
 - **Lisensi offline Ed25519.** Satu lisensi dapat dipakai untuk **Alpha-Trade dan HFT-Alpha-Trade**; key disimpan lokal dan UI menampilkan sisa masa berlaku.
+- **Free update.** Setiap start, aplikasi mengecek versi terbaru dan memberi pilihan update.
 
 ---
 
@@ -42,6 +56,7 @@
 | **Daily Stop** | Equity turun 2% dari awal hari UTC → tutup semua & lock. |
 | **Peak Trailing Stop** | Equity turun 3% dari puncak hari → tutup semua & lock. Puncak disimpan lintas restart. |
 | **Risk Throttle** | 2 loss beruntun → risk di-cap 0.1% sampai ada win. 3 loss beruntun → pause 15 menit. |
+| **Auto-update** | Cek `version.json` di repo saat start; update gratis, bisa pilih versi sekarang atau terbaru. |
 
 ---
 
@@ -73,16 +88,26 @@
 - **Windows 10/11 64-bit**
 - **MetaTrader 5** sudah terpasang, login, dan **Algo Trading ON** (`Ctrl+E`)
 - Di MT5: `Tools → Options → Expert Advisors` → **hilangkan centang** *Disable algorithmic trading via external Python API*
-- Koneksi internet untuk Telegram, kalender berita, dan verifikasi jam lisensi
+- Koneksi internet untuk Telegram, kalender berita, verifikasi jam lisensi, dan cek update
 
 > Jalankan aplikasi dari folder yang bisa ditulis (Desktop/Documents), **bukan** `C:\Program Files`, karena folder `data/` dibuat di samping `.exe`.
 
-### 2. Jalankan
+### 2. Jalankan installer
+
+Double-click **`INSTALL_HFT.bat`**.
+
+- Installer mengecek **Python**, **pip**, dan requirements (`MetaTrader5`, `numpy`, `cryptography`).
+- Jika semuanya sudah ada, installer menampilkan:
+  **`[OK] Semua requirements sudah tersedia.`**
+- Jika ada yang belum ada, installer memasangnya otomatis (Python 3.13, pip, dan package requirements).
+- Setelah selesai, lanjut ke langkah berikutnya.
+
+### 3. Jalankan aplikasi
 
 - Double-click **`START_HFT.bat`**, atau
-- Double-click **`HFT-Alpha-Trade.exe`**
+- Double-click **`hft_alpha_trade.exe`**
 
-### 3. Lisensi (first run)
+### 4. Lisensi (first run)
 
 Layar pertama adalah input lisensi:
 
@@ -93,7 +118,7 @@ Layar pertama adalah input lisensi:
 
 ![License screen](screenshot_license.png)
 
-### 4. Setup Telegram (opsional, first run)
+### 5. Setup Telegram (opsional, first run)
 
 Setelah lisensi, layar setup Telegram muncul. Boleh dilewati dengan Enter.
 
@@ -104,7 +129,7 @@ Setelah lisensi, layar setup Telegram muncul. Boleh dilewati dengan Enter.
 
 ![Telegram setup](screenshot_telegram.png)
 
-### 5. Pilih pair
+### 6. Pilih pair
 
 Picker membaca seluruh simbol tradable broker dan mendukung alias (`XAUUSD` → `XAUUSDm`, dst).
 
@@ -118,7 +143,7 @@ Picker membaca seluruh simbol tradable broker dan mendukung alias (`XAUUSD` → 
 | `Enter` | Mulai |
 | `Esc` | Keluar |
 
-### 6. ARM
+### 7. ARM
 
 Default **STANDBY** — belum ada order sebelum di-arm.
 
@@ -126,7 +151,7 @@ Default **STANDBY** — belum ada order sebelum di-arm.
 - Atau jalankan dengan `--arm`:
 
 ```bat
-HFT-Alpha-Trade.exe --symbols XAUUSD,EURUSD --session london_ny --arm
+hft_alpha_trade.exe --symbols XAUUSD,EURUSD --session london_ny --arm
 ```
 
 ---
@@ -171,8 +196,56 @@ Hanya **user_id** yang dikonfigurasi yang bisa memberi perintah.
 - Disimpan di `data/license.key` + backup `%LOCALAPPDATA%/HFT-Alpha-Trade/license.key`.
 - UI menampilkan cuplikan key tersensor (mis. `ATLIC1.eyJidXllc…-UCg`) dan sisa hari.
 - Lisensi expired, akun MT5 tidak cocok, atau jam PC dimundurkan → aplikasi terkunci dengan alasan jelas.
+- **Free update** selama masa lisensi.
+
+### Pilihan paket lisensi
+
+| Paket | Masa aktif |
+|---|---|
+| **7 hari** | 7 hari |
+| **15 hari** | 15 hari |
+| **1 bulan** | 30 hari |
+| **3 bulan** | 90 hari |
+| **6 bulan** | 180 hari |
+| **12 bulan** | 365 hari |
+
+**Harga & pembelian:** WhatsApp **[+62 856-2712-193](https://wa.me/628562712193)**  
+Atau langsung: **https://wa.me/628562712193**
 
 Untuk mengganti lisensi: hapus `data/license.key` dan backup-nya, lalu jalankan ulang.
+
+---
+
+## Update gratis & auto-update
+
+- Setiap start, `hft_alpha_trade.exe` mengecek `version.json` di repo publik.
+- Jika ada versi lebih baru, muncul pilihan:
+  - **`[1]`** pakai versi sekarang
+  - **`[2]`** update sekarang (disarankan)
+- Update mengunduh exe baru, memverifikasi **SHA-256**, mengganti exe, lalu restart otomatis.
+- **Data, lisensi, dan konfigurasi Telegram tetap aman** (folder `data/` tidak dihapus).
+- Update **gratis** untuk semua pengguna lisensi.
+- Untuk melewati cek update: `hft_alpha_trade.exe --no-update`
+
+---
+
+## Changelog
+
+### V1.0 — 2026-12-05
+
+Rilis publik pertama:
+
+- Human-paced M1 scalping + H1 bias + regime filter (ADX, slope, chop).
+- Entry filter: spread, RR minimum, fresh pullback, H1 stretch, anti-chase.
+- News filter 15 menit sebelum / 10 menit sesudah + flatten 2 menit sebelum rilis.
+- Partial TP 50% di +1R, lock sisa posisi +0.2R, BE, dan trailing ATR.
+- Weak-entry exit dan stagnation exit.
+- Adaptive risk 0.2% / 0.1%, extreme-trend cap, risk throttle setelah loss.
+- Daily stop 2% dan peak trailing stop 3% (persisten lintas restart).
+- Telegram report otomatis, remote `/arm` / `/standby`, dan setup UI (`G`).
+- Lisensi offline Ed25519, 1 lisensi untuk 2 program, cuplikan key + sisa hari.
+- Auto-update gratis + installer requirements.
+- UI CLI 5 tema, panel posisi + log, log penuh, close-all, session switch.
 
 ---
 
@@ -185,6 +258,8 @@ Untuk mengganti lisensi: hapus `data/license.key` dan backup-nya, lalu jalankan 
 | **Telegram tidak mengirim** | Jalankan `/start` ke bot, pastikan Chat ID dan User ID benar. Setup ulang dengan `G` / `Setup-Telegram.bat`. |
 | **Lisensi ditolak** | Cek masa berlaku, akun MT5, dan jam PC (set otomatis). |
 | **Simbol tidak muncul** | Hanya simbol dengan `trade_mode = FULL` yang ditampilkan. Cek *Specification* di MT5. |
+| **Update gagal** | Tutup aplikasi, pastikan folder bisa ditulis, lalu jalankan ulang. Atau unduh exe terbaru manual dari repo. |
+| **Installer gagal install Python** | Install manual dari https://python.org/downloads/ (centang *Add Python to PATH*), lalu jalankan `INSTALL_HFT.bat` lagi. |
 | **MT5 Python API disabled** | `Tools → Options → Expert Advisors` → hilangkan centang *Disable algorithmic trading via external Python API*. |
 
 ---

@@ -2,5 +2,5 @@
 setlocal
 cd /d "%~dp0"
 title HFT-Alpha-Trade Telegram Setup
-HFT-Alpha-Trade.exe --telegram-setup
+hft_alpha_trade.exe --telegram-setup
 pause

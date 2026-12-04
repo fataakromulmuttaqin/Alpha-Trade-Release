@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "released": "2026-12-05",
+  "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Public/main/hft_alpha_trade.exe",
+  "sha256": "B5DEB566167D17FEAD639A8ADE674C743B7EBF9BD1D44D84E9A4786F70D298BC",
+  "notes": [
+    "Rilis publik pertama HFT-Alpha-Trade V1.0.",
+    "Human-paced M1 scalping + H1 bias + regime filter (ADX, slope, chop).",
+    "News filter 15 menit sebelum / 10 menit sesudah + flatten 2 menit sebelum rilis.",
+    "Partial TP 50% di +1R, lock sisa posisi +0.2R, BE dan trailing ATR.",
+    "Weak-entry exit, stagnation exit, dan anti-chase (M1 + H1 stretch).",
+    "Adaptive risk, extreme-trend cap, risk throttle setelah loss beruntun.",
+    "Daily stop 2% dan peak trailing stop 3% (persisten lintas restart).",
+    "Telegram report otomatis, remote /arm /standby, dan setup UI (tombol G).",
+    "Lisensi offline Ed25519: 1 lisensi untuk Alpha-Trade dan HFT-Alpha-Trade.",
+    "Auto-update gratis + installer requirements."
+  ]
+}
