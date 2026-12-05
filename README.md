@@ -1,284 +1,151 @@
 ﻿# HFT-Alpha-Trade
 
-**Scalper MT5 human-paced dengan guardrails berlapis, regime filter, dan remote control Telegram.**
+**Scalper MT5 human-paced dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.0** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.1.0** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
-> Distribusi dalam bentuk **executable Windows** — source code tidak disertakan.
+> Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
+> Screenshot di bawah memakai **data demo**, bukan akun pengguna.
 
-![Dashboard HFT-Alpha-Trade](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/screenshot_ui.png)
+## Download & Jalankan
 
-## Isi repo
+1. Download **`hft_alpha_trade.exe`** dari repo ini.
+2. Letakkan di folder yang bisa ditulis (contoh: `D:\HFT-Alpha-Trade`), **bukan** `Program Files`.
+3. Pastikan **MetaTrader 5** sudah terpasang, login, dan **Algo Trading ON** (`Ctrl+E`).
+4. **Double-click `hft_alpha_trade.exe`**.
+5. Backend log tampil sebentar saat load, lalu otomatis tertutup dan GUI terbuka.
+6. Jika belum punya lisensi, window **Aktivasi Lisensi** muncul sebelum dashboard. Paste key `ATLIC1...` lalu klik **Aktifkan**.
+7. Pilih pair dari **daftar pair broker** (bukan ketik manual), lalu klik **Simpan pair**.
+8. Aktifkan switch **ARMED** di kanan atas bila ingin bot membuka posisi otomatis.
 
-| File | Fungsi |
-|---|---|
-| **`hft_alpha_trade.exe`** | Aplikasi utama (Windows 64-bit, dependency sudah dibundel) |
-| **`INSTALL_HFT.bat`** | Installer/checker Python, pip, dan requirements (`MetaTrader5`, `numpy`, `cryptography`) |
-| `version.json` | Metadata versi untuk auto-update |
+**Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-> Cukup **2 file utama**: `hft_alpha_trade.exe` + `INSTALL_HFT.bat`. File lain hanya metadata dan dokumentasi.
+## Tampilan
 
----
+![Dashboard](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/dashboard_dark.png)
 
-## Kenapa HFT-Alpha-Trade?
+![Light + Rupiah](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/dashboard_light_idr.png)
 
-- **Human-paced, bukan latency arbitrage.** Sinyal hanya dari candle M1 yang sudah close, dengan pullback-resume EMA9/EMA21. Tidak ada feed-lag, spam order, atau chasing tick.
-- **Satu arah dengan H1.** Entry M1 hanya boleh searah bias H1 (close vs EMA21 H1). Counter-trend difilter.
-- **Regime-aware.** Hanya trading saat H1 trending: ADX, slope EMA21, dan chop M1 dicek sebelum entry.
-- **Guardrails berlapis.** Rate limit, cooldown, min hold, spread guard, RR minimum, news filter, daily stop, peak trailing stop, loss throttle, dan circuit breaker perilaku.
-- **Profit protection.** Partial TP 50% di +1R, lock sisa posisi, break-even, trailing ATR, weak-entry exit, dan stagnation exit.
-- **Remote Telegram.** Report otomatis tiap jam, `/status`, `/arm`, `/standby`, `/report`, `/trades`, `/stats`, `/positions`.
-- **UI CLI yang nyaman.** 5 tema, panel posisi + log, tampilan log penuh, tombol sesi, close-all, dan setup Telegram langsung dari dashboard.
-- **Lisensi offline Ed25519.** Satu lisensi dapat dipakai untuk **Alpha-Trade dan HFT-Alpha-Trade**; key disimpan lokal dan UI menampilkan sisa masa berlaku.
-- **Free update.** Setiap start, aplikasi mengecek versi terbaru dan memberi pilihan update.
+![Aktivasi lisensi](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/license_gate.png)
 
----
+![Pilih pair](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/pair_picker.png)
 
-## Fungsi utama
+## Fitur GUI
 
-| Fungsi | Detail |
-|---|---|
-| **Sinyal** | Candle M1 closed. Trend EMA9 vs EMA21; entry saat pullback menyentuh zona EMA9 lalu close kembali searah trend dengan body ≥ 0.25×ATR. |
-| **H1 Bias** | Entry hanya searah H1 (close vs EMA21 H1). |
-| **Regime Filter** | ADX H1 ≥ 22, slope EMA21 ≥ 0.15×ATR / 5 bar, chop M1 ≤ 7 cross / 30 bar. |
-| **Adaptive Risk** | 0.2% saat regime kuat, 0.1% saat marginal. Trend ekstrem (ADX ≥ 35 atau slope ≥ 0.45×ATR) otomatis di-cap ke 0.1%. |
-| **Fresh Pullback** | Harga harus ≤ 0.6×ATR dari EMA9 saat entry — anti-chase. |
-| **H1 Stretch** | Entry ditolak jika H1 sudah > 1.5×ATR dari EMA21 — anti late-trend. |
-| **Spread Guard** | Spread ≤ 30% ATR, ≤ 2.5× median pair, dan ≤ 15% jarak SL. |
-| **RR Minimum** | TP minimal 1.5× jarak SL. |
-| **News Filter** | Blokir entry 15 menit sebelum dan 10 menit sesudah rilis high-impact. Posisi di-flatten 2 menit sebelum rilis. |
-| **Partial TP** | Tutup 50% di +1R; sisa posisi dikunci minimal +0.2R. |
-| **Weak-Entry Exit** | Jika belum mencapai +0.3R MFE setelah 3 menit dan profit ≤ +0.1R, posisi ditutup lebih awal. |
-| **Stagnation Exit** | Posisi yang tidak berkembang 0.3×ATR dalam 5 menit ditutup (fallback). |
-| **Manage** | BE di +0.8R, trailing 1.0×ATR di +1.2R, modify throttled. |
-| **Reverse Close** | Tutup posisi hanya jika M1 flip **dan** bias H1 ikut berbalik. |
-| **Daily Stop** | Equity turun 2% dari awal hari UTC → tutup semua & lock. |
-| **Peak Trailing Stop** | Equity turun 3% dari puncak hari → tutup semua & lock. Puncak disimpan lintas restart. |
-| **Risk Throttle** | 2 loss beruntun → risk di-cap 0.1% sampai ada win. 3 loss beruntun → pause 15 menit. |
-| **Auto-update** | Cek `version.json` di repo saat start; update gratis, bisa pilih versi sekarang atau terbaru. |
+- **Neumorphism dark & light**, palet 60-30-10. Hijau/merah hanya untuk P&L.
+- **Responsif**: window menyesuaikan ukuran monitor, bisa di-resize manual (minimum 760×520). Di layar kecil sidebar menjadi drawer.
+- **Dashboard lengkap**: net P&L, winrate, profit factor, max drawdown, total trade, P&L hari ini, kurva ekuitas, kalender harian, posisi terbuka, sinyal per pair, dan log live.
+- **Riwayat trade** dengan filter periode/pair + export CSV.
+- **Kalender P&L** per hari (WIB); klik tanggal untuk melihat detail trade hari itu.
+- **Log aktivitas** dengan filter level, pencarian, dan auto-scroll.
+- **Pair picker**: daftar pair tradable dari broker, pencarian + checkbox, maksimal 12.
+- **Indikator MT5**: pill kecil di header — **MT5 online**, **MT5 offline**, atau **AutoTrading off**.
+- **Mata uang akun**: nominal mengikuti mata uang akun MT5 (USD/IDR). Toggle USD/IDR mengonversi dua arah memakai kurs terbaru.
+- **Gerbang lisensi GUI** sebelum MT5/dashboard; satu lisensi berlaku untuk **Alpha-Trade + HFT-Alpha-Trade**.
+- **Auto-update GUI**: cek versi baru, download, verifikasi SHA-256, restart otomatis. Gratis untuk pengguna lisensi.
+- **Telegram di Pengaturan**: token/chat/user, interval report, tombol tes kirim.
 
----
+## Strategi
 
-## Guardrails default
+- Sinyal M1 **EMA 9/21 pullback** dengan filter **H1 bias**.
+- **Regime filter**: ADX H1, slope EMA21 H1, dan chop M1.
+- **Anti-chase**: jarak harga dari EMA9 M1 dan stretch H1.
+- **News filter**: blokir entry 15 menit sebelum / 10 menit sesudah rilis high-impact, dan flatten 2 menit sebelum rilis.
+- **Partial TP 50% di +1R**, sisa posisi dikunci minimal +0.2R, lalu BE/trailing ATR.
+- **Weak-entry exit**, **stagnation exit**, melawan trend H1, dan spread filter.
+- **Adaptive risk**, extreme-trend cap, risk throttle setelah loss beruntun.
+- **Human-paced**: batas entry per menit/jam, cooldown per pair, minimum hold.
 
-| Limit | Default |
-|---|---|
-| Max posisi terbuka | **9** global, **3** per pair |
-| Entry per menit / jam | **6 / 45** |
-| Cooldown setelah close | **45 detik** per pair |
-| Umur minimum posisi | **60 detik** |
-| Order actions backstop | **20/menit** |
-| Daily equity stop | **2%** dari awal hari UTC |
-| Peak trailing stop | **3%** dari puncak hari |
-| Consecutive losses | **3 → pause 15 menit** |
-| Risk throttle | **2 loss → cap 0.1% sampai win** |
-| News block | **15 menit sebelum / 10 menit sesudah** |
-| News flatten | **2 menit sebelum rilis** |
-| Session default | `london_ny` (bisa `all`, `london`, `newyork`, `tokyo`) |
-| Slippage / deviation | **20 points** |
-| Requote retry | 2×, 3 detik, anti-duplicate |
+## Guardrails
 
----
+| Guardrail | Default |
+|---|---:|
+| Risk per trade | 0.2% (adaptive 0.1%) |
+| Max posisi | 9 (3 per pair) |
+| Daily stop | 2% |
+| Peak trailing stop | 3% dari puncak hari |
+| Max entry | 6/menit · 45/jam |
+| Cooldown per pair | 45 detik |
+| Loss beruntun | cooldown 15 menit + risk throttle |
 
-## Cara pakai
-
-### 1. Kebutuhan
-
-- **Windows 10/11 64-bit**
-- **MetaTrader 5** sudah terpasang, login, dan **Algo Trading ON** (`Ctrl+E`)
-- Di MT5: `Tools → Options → Expert Advisors` → **hilangkan centang** *Disable algorithmic trading via external Python API*
-- Koneksi internet untuk Telegram, kalender berita, verifikasi jam lisensi, dan cek update
-
-> Jalankan aplikasi dari folder yang bisa ditulis (Desktop/Documents), **bukan** `C:\Program Files`, karena folder `data/` dibuat di samping `.exe`.
-
-### 2. Jalankan installer
-
-Double-click **`INSTALL_HFT.bat`**.
-
-- Installer mengecek **Python**, **pip**, dan requirements (`MetaTrader5`, `numpy`, `cryptography`).
-- Jika semuanya sudah ada, installer menampilkan:
-  **`[OK] Semua requirements sudah tersedia.`**
-- Jika ada yang belum ada, installer memasangnya otomatis (Python 3.13, pip, dan package requirements).
-- Setelah selesai, lanjut ke langkah berikutnya.
-
-### 3. Jalankan aplikasi
-
-- Double-click **`hft_alpha_trade.exe`**.
-- Kalau ingin melihat pesan error saat start, buka Command Prompt di folder ini lalu jalankan:
-  ```bat
-  hft_alpha_trade.exe
-  ```
-
-### 4. Lisensi (first run)
-
-Layar pertama adalah input lisensi:
-
-1. Paste key `ATLIC1...`, tekan Enter.
-2. Jika lisensi Alpha-Trade sudah aktif di PC yang sama, cukup tekan **Enter** untuk memakainya.
-3. Key disimpan lokal; run berikutnya tidak menanyakan lagi.
-4. Dashboard menampilkan cuplikan key tersensor + sisa masa berlaku.
-
-![License screen](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/screenshot_license.png)
-
-### 5. Setup Telegram (opsional, first run)
-
-Setelah lisensi, layar setup Telegram muncul. Boleh dilewati dengan Enter.
-
-- Isi **Token Bot**, **Chat ID**, dan **User ID**.
-- Input kosong = nilai lama dipertahankan; nilai baru otomatis menggantikan.
-- Token diketik tersembunyi (paste tetap bisa).
-- Bisa dibuka lagi kapan saja dengan tombol **`G`** di dashboard, atau:
-  ```bat
-  hft_alpha_trade.exe --telegram-setup
-  ```
-
-![Telegram setup](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/screenshot_telegram.png)
-
-### 6. Pilih pair
-
-Picker membaca seluruh simbol tradable broker dan mendukung alias (`XAUUSD` → `XAUUSDm`, dst).
-
-| Key | Fungsi |
-|:---:|---|
-| `↑` `↓` `PgUp` `PgDn` | Pindah kursor |
-| Ketik huruf | Filter simbol (`xau`, `eur`, `btc`, ...) |
-| `Backspace` | Hapus filter |
-| `Space` | Pilih / lepas pair (maks 12) |
-| `A` | Pilih semua yang terlihat |
-| `Enter` | Mulai |
-| `Esc` | Keluar |
-
-### 7. ARM
-
-Default **STANDBY** — belum ada order sebelum di-arm.
-
-- Tekan **`A`** untuk ARM / STANDBY.
-- Atau jalankan dengan `--arm`:
-
-```bat
-hft_alpha_trade.exe --symbols XAUUSD,EURUSD --session london_ny --arm
-```
-
----
-
-## Keyboard dashboard
-
-| Key | Fungsi |
-|:---:|---|
-| `A` | ARM / STANDBY (clear latch daily/peak stop; baseline & peak hari tetap) |
-| `S` | Ganti sesi: `LONDON → US → ALL → LDN-NY` |
-| `T` | Ganti tema: `dusk → sage → ember → ocean → mono` (tersimpan) |
-| `L` | Tampilan log penuh (pesan di-wrap, tidak terpotong) |
-| `G` | Setup Telegram (token / chat ID / user ID) |
-| `C` `C` | Tutup semua posisi — tekan dua kali dalam 10 detik |
-| `Q` | Keluar (SL/TP broker tetap aktif) |
-
----
+Semua bisa diubah dari **Pengaturan** atau lewat Telegram.
 
 ## Telegram
 
-Bot mengirim **report otomatis tiap 60 menit** dan menerima perintah manual.
+Setup di **Pengaturan → Telegram**: isi bot token, chat ID, user ID, lalu **Simpan** dan **Tes kirim**.
 
-| Perintah | Fungsi |
-|---|---|
-| `/status` | Akun, equity, P/L harian, peak DD, lisensi, posisi, sinyal, guard |
-| `/arm` | ARM — aktifkan eksekusi (re-arm setelah daily/peak stop) |
-| `/standby` | STANDBY — jeda entry baru; posisi existing tetap dikelola |
-| `/report` atau `/report 6` | Report detail 24 jam (atau N jam terakhir) |
-| `/trades` atau `/trades 20` | N trade terakhir + PnL/R/alasan close |
-| `/stats` | Statistik all-time, per pair, alasan close |
-| `/positions` | Posisi terbuka + P/L dan R saat ini |
-| `/help` | Daftar perintah |
+Perintah utama:
 
-Hanya **user_id** yang dikonfigurasi yang bisa memberi perintah.
+```text
+/status /arm /standby /report /trades /stats /positions
+/calendar /logs /settings
+/session /risk /risklow /adaptive /partial /news
+/daily /peak /maxopen /maxpair /interval
+/pairs /theme /currency /closeall confirm /help
+```
 
----
+Perubahan `/theme` dan `/currency` langsung terlihat di GUI. Perubahan setting tersimpan dan dipakai lagi saat restart.
 
-## Lisensi
-
-- Format: `ATLIC1.xxxxx.yyyyy` (Ed25519, offline).
-- **1 lisensi untuk 2 program:** Alpha-Trade dan HFT-Alpha-Trade.
-- Disimpan di `data/license.key` + backup `%LOCALAPPDATA%/HFT-Alpha-Trade/license.key`.
-- UI menampilkan cuplikan key tersensor (mis. `ATLIC1.eyJidXllc…-UCg`) dan sisa hari.
-- Lisensi expired, akun MT5 tidak cocok, atau jam PC dimundurkan → aplikasi terkunci dengan alasan jelas.
-- **Free update** selama masa lisensi.
-
-### Pilihan paket lisensi
+## Lisensi & Harga
 
 | Paket | Masa aktif |
 |---|---|
-| **7 hari** | 7 hari |
-| **15 hari** | 15 hari |
-| **1 bulan** | 30 hari |
-| **3 bulan** | 90 hari |
-| **6 bulan** | 180 hari |
-| **12 bulan** | 365 hari |
+| 7 hari | 7 hari |
+| 15 hari | 15 hari |
+| 1 bulan | 30 hari |
+| 3 bulan | 90 hari |
+| 6 bulan | 180 hari |
+| 12 bulan | 365 hari |
 
-**Harga & pembelian:** WhatsApp **[+62 856-2712-193](https://wa.me/628562712193)**  
-Atau langsung: **https://wa.me/628562712193**
+**Pembelian via WhatsApp:** **[+62 856-2712-193](https://wa.me/628562712193)**
 
-Untuk mengganti lisensi: hapus `data/license.key` dan backup-nya, lalu jalankan ulang.
+- **1 lisensi untuk 2 program**: Alpha-Trade dan HFT-Alpha-Trade.
+- Lisensi offline Ed25519, terikat ke akun MT5 saat verifikasi.
+- UI menampilkan key tersensor + sisa masa aktif.
+- Lisensi expired / akun MT5 tidak cocok / jam PC dimundurkan → aplikasi terkunci.
 
----
+## Update
 
-## Update gratis & auto-update
+Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. Jika ada versi baru:
 
-- Setiap start, `hft_alpha_trade.exe` mengecek `version.json` di repo publik.
-- Jika ada versi lebih baru, muncul pilihan:
-  - **`[1]`** pakai versi sekarang
-  - **`[2]`** update sekarang (disarankan)
-- Update mengunduh exe baru, memverifikasi **SHA-256**, mengganti exe, lalu restart otomatis.
-- **Data, lisensi, dan konfigurasi Telegram tetap aman** (folder `data/` tidak dihapus).
-- Update **gratis** untuk semua pengguna lisensi.
-- Untuk melewati cek update: `hft_alpha_trade.exe --no-update`
+- Tampil catatan rilis + pilihan **Nanti / Update sekarang**.
+- Download EXE baru, verifikasi SHA-256, lalu restart otomatis.
+- Data, lisensi, journal, dan konfigurasi Telegram tetap aman.
 
----
+**Free update** untuk semua pengguna lisensi.
 
-## Changelog
+## Changelog V1.1.0
 
-### V1.0 — 2026-12-05
-
-Rilis publik pertama:
-
-- Human-paced M1 scalping + H1 bias + regime filter (ADX, slope, chop).
-- Entry filter: spread, RR minimum, fresh pullback, H1 stretch, anti-chase.
-- News filter 15 menit sebelum / 10 menit sesudah + flatten 2 menit sebelum rilis.
-- Partial TP 50% di +1R, lock sisa posisi +0.2R, BE, dan trailing ATR.
-- Weak-entry exit dan stagnation exit.
-- Adaptive risk 0.2% / 0.1%, extreme-trend cap, risk throttle setelah loss.
-- Daily stop 2% dan peak trailing stop 3% (persisten lintas restart).
-- Telegram report otomatis, remote `/arm` / `/standby`, dan setup UI (`G`).
-- Lisensi offline Ed25519, 1 lisensi untuk 2 program, cuplikan key + sisa hari.
-- Auto-update gratis + installer requirements.
-- UI CLI 5 tema, panel posisi + log, log penuh, close-all, session switch.
-
----
+- GUI neumorphism dark/light, responsive, resizable, sidebar drawer.
+- Dashboard P&L, winrate, profit factor, drawdown, equity curve, kalender, posisi, sinyal, log.
+- Riwayat trade + kalender interaktif + log view.
+- Pair picker dari daftar broker (search + checkbox, maksimal 12).
+- Gerbang lisensi dan update di dalam GUI; tanpa console screen.
+- Indikator koneksi MT5 / AutoTrading off.
+- Perbaikan konversi mata uang akun IDR (tidak lagi dikali kurs ganda).
+- Perbaikan scroll riwayat harian di kalender.
+- Icon aplikasi khusus (bukan logo Python).
+- Backend log tampil saat load lalu otomatis tertutup.
+- Telegram settings di GUI + perintah kontrol lengkap.
 
 ## Troubleshooting
 
 | Masalah | Solusi |
 |---|---|
-| **`10027` / AutoTrading OFF** | Aktifkan Algo Trading di MT5 (`Ctrl+E`). Bot pause dan lanjut otomatis. |
-| **Jendela terasa macet** | `Alt+Space` → `N` (minimize) / `M` (move), atau `Win+Down`. `F11` fullscreen di Windows Terminal. QuickEdit otomatis dimatikan saat dashboard. |
-| **Telegram tidak mengirim** | Jalankan `/start` ke bot, pastikan Chat ID dan User ID benar. Setup ulang dengan `G` atau `hft_alpha_trade.exe --telegram-setup`. |
-| **Lisensi ditolak** | Cek masa berlaku, akun MT5, dan jam PC (set otomatis). |
-| **Simbol tidak muncul** | Hanya simbol dengan `trade_mode = FULL` yang ditampilkan. Cek *Specification* di MT5. |
-| **Update gagal** | Tutup aplikasi, pastikan folder bisa ditulis, lalu jalankan ulang. Atau unduh exe terbaru manual dari repo. |
-| **Installer gagal install Python** | Install manual dari https://python.org/downloads/ (centang *Add Python to PATH*), lalu jalankan `INSTALL_HFT.bat` lagi. |
-| **MT5 Python API disabled** | `Tools → Options → Expert Advisors` → hilangkan centang *Disable algorithmic trading via external Python API*. |
+| GUI tidak terbuka | Pastikan WebView2 Runtime terpasang (biasanya sudah di Windows 10/11). |
+| MT5 offline | Buka MT5, login, dan nyalakan **Algo Trading** (`Ctrl+E`). |
+| Lisensi ditolak | Pastikan key benar, akun MT5 sesuai, dan jam PC tidak dimundurkan. |
+| Telegram tidak mengirim | Jalankan `/start` ke bot, cek Chat ID/User ID di Pengaturan, lalu **Tes kirim**. |
+| Pair tidak muncul | Refresh daftar pair di Pengaturan; pastikan pair tradable di Market Watch. |
+| Ingin lihat log | **Log aktivitas** di sidebar, atau buka folder `data/logs`. |
+
+## Catatan
+
+- Aplikasi ini alat bantu eksekusi, **bukan jaminan profit**. Trading memiliki risiko.
+- Selalu uji di akun demo sebelum akun real.
+- Jangan tutup aplikasi saat posisi terbuka tanpa memastikan SL/TP broker sudah aktif.
+- Source code tidak disertakan dalam distribusi publik.
 
 ---
 
-## Catatan keamanan
-
-- Default **DEMO-only**; akun real ditolak kecuali dijalankan dengan `--real`.
-- SL/TP dipasang di broker; menutup aplikasi tidak menghapus proteksi.
-- Source code tidak disertakan. Executable didistribusikan untuk pengguna berlisensi; jangan redistribusikan tanpa izin.
-- File `data/` (lisensi, state, jurnal, konfigurasi Telegram) bersifat lokal dan tidak disertakan di repo.
-
----
-
-## Disclaimer
-
-> Trading forex, gold, indices, dan CFD dengan leverage memiliki risiko tinggi.
-> Tidak ada jaminan profit. Uji di **akun demo** terlebih dahulu, gunakan risiko yang wajar, dan patuhi ketentuan broker.
+**HFT Alpha-Trade V1.1.0** · Free update · WhatsApp **+62 856-2712-193**
