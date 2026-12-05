@@ -2,7 +2,7 @@
 
 **Scalper MT5 human-paced dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.1.0** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.1.1** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -13,12 +13,14 @@
 2. Letakkan di folder yang bisa ditulis (contoh: `D:\HFT-Alpha-Trade`), **bukan** `Program Files`.
 3. Pastikan **MetaTrader 5** sudah terpasang, login, dan **Algo Trading ON** (`Ctrl+E`).
 4. **Double-click `hft_alpha_trade.exe`**.
-5. Backend log tampil sebentar saat load, lalu otomatis tertutup dan GUI terbuka.
+5. Backend log tampil saat load. Di gerbang lisensi console tetap terlihat agar error MT5 terbaca; setelah dashboard terbuka console otomatis disembunyikan dari layar dan taskbar.
 6. Jika belum punya lisensi, window **Aktivasi Lisensi** muncul sebelum dashboard. Paste key `ATLIC1...` lalu klik **Aktifkan**.
 7. Pilih pair dari **daftar pair broker** (bukan ketik manual), lalu klik **Simpan pair**.
 8. Aktifkan switch **ARMED** di kanan atas bila ingin bot membuka posisi otomatis.
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
+
+**File:** `hft_alpha_trade.exe` · **29.237.656 bytes** · **SHA-256** `13E3007A103344AE77EE28840CA62E0D3CDADFF55079716DDF39033B5E9C90DB`
 
 ## Tampilan
 
@@ -35,6 +37,9 @@
 - **Neumorphism dark & light**, palet 60-30-10. Hijau/merah hanya untuk P&L.
 - **Responsif**: window menyesuaikan ukuran monitor, bisa di-resize manual (minimum 760×520). Di layar kecil sidebar menjadi drawer.
 - **Dashboard lengkap**: net P&L, winrate, profit factor, max drawdown, total trade, P&L hari ini, kurva ekuitas, kalender harian, posisi terbuka, sinyal per pair, dan log live.
+- **Tombol refresh** di header untuk memuat ulang data kapan saja.
+- **Sinyal & kondisi live**: H1 bias (`Up`/`Down`), ADX, slope, chop, spread, dan status entry diperbarui tiap siklus; jam update ditampilkan di kartu sinyal.
+- **Indikator Algo ON/OFF**: chip di header + banner peringatan jika mode **ARMED** tetapi AutoTrading MT5 mati.
 - **Riwayat trade** dengan filter periode/pair + export CSV.
 - **Kalender P&L** per hari (WIB); klik tanggal untuk melihat detail trade hari itu.
 - **Log aktivitas** dengan filter level, pencarian, dan auto-scroll.
@@ -114,13 +119,23 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 **Free update** untuk semua pengguna lisensi.
 
+## Changelog V1.1.1
+
+- Font dashboard diperbesar +2px agar lebih nyaman dibaca.
+- Tombol **refresh** di header GUI.
+- Indikator **Algo ON/OFF** + banner peringatan saat ARMED tetapi AutoTrading MT5 off.
+- Sinyal & kondisi live: H1 bias `Up`/`Down`, ADX, slope, chop, spread, status, plus jam update.
+- Console Windows Terminal lebih andal disembunyikan setelah dashboard; console tetap terlihat di gerbang lisensi agar error MT5 terbaca.
+- Stabilitas WebView2: atribut API diprivatkan supaya tidak ada introspeksi COM dari thread salah.
+- Versi aplikasi dan halaman lisensi menjadi 1.1.1.
+
 ## Changelog V1.1.0
 
 - GUI neumorphism dark/light, responsive, resizable, sidebar drawer.
 - Dashboard P&L, winrate, profit factor, drawdown, equity curve, kalender, posisi, sinyal, log.
 - Riwayat trade + kalender interaktif + log view.
 - Pair picker dari daftar broker (search + checkbox, maksimal 12).
-- Gerbang lisensi dan update di dalam GUI; tanpa console screen.
+- Gerbang lisensi dan update di dalam GUI.
 - Indikator koneksi MT5 / AutoTrading off.
 - Perbaikan konversi mata uang akun IDR (tidak lagi dikali kurs ganda).
 - Perbaikan scroll riwayat harian di kalender.
@@ -148,4 +163,4 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**HFT Alpha-Trade V1.1.0** · Free update · WhatsApp **+62 856-2712-193**
+**HFT Alpha-Trade V1.1.1** · Free update · WhatsApp **+62 856-2712-193**
