@@ -2,7 +2,7 @@
 
 **Scalper MT5 human-paced dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.1.1** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.2.0** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -20,7 +20,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `hft_alpha_trade.exe` · **29.237.656 bytes** · **SHA-256** `13E3007A103344AE77EE28840CA62E0D3CDADFF55079716DDF39033B5E9C90DB`
+**File:** `hft_alpha_trade.exe` · **29.255.566 bytes** · **SHA-256** `FC20C2E1FF7D0FF17241EFF2A8125FF16881653EDA3F1B005F438CA03BF88FDD`
 
 ## Tampilan
 
@@ -37,6 +37,7 @@
 - **Neumorphism dark & light**, palet 60-30-10. Hijau/merah hanya untuk P&L.
 - **Responsif**: window menyesuaikan ukuran monitor, bisa di-resize manual (minimum 760×520). Di layar kecil sidebar menjadi drawer.
 - **Dashboard lengkap**: net P&L, winrate, profit factor, max drawdown, total trade, P&L hari ini, kurva ekuitas, kalender harian, posisi terbuka, sinyal per pair, dan log live.
+- **Export PNG**: tombol download di kartu kurva ekuitas dan kalender P&L; share card 2160×2160 dengan branding, periode, P&L, winrate, PF, drawdown, dan badge DEMO/REAL.
 - **Tombol refresh** di header untuk memuat ulang data kapan saja.
 - **Sinyal & kondisi live**: H1 bias (`Up`/`Down`), ADX, slope, chop, spread, dan status entry diperbarui tiap siklus; jam update ditampilkan di kartu sinyal.
 - **Indikator Algo ON/OFF**: chip di header + banner peringatan jika mode **ARMED** tetapi AutoTrading MT5 mati.
@@ -52,9 +53,10 @@
 
 ## Strategi
 
-- Sinyal M1 **EMA 9/21 pullback** dengan filter **H1 bias**.
-- **Regime filter**: ADX H1, slope EMA21 H1, dan chop M1.
-- **Anti-chase**: jarak harga dari EMA9 M1 dan stretch H1.
+- Sinyal M1 **EMA 9/21 pullback** dengan filter **H1 bias**, **BB 0,50**, dan **VWAP**.
+- **Anti-chase**: harga tidak boleh terlalu jauh dari EMA9, dan close harus di paruh bawah upper band (buy) / paruh atas lower band (sell).
+- **Entry kedua range Asia**: retracement 23,6–61,8% dari range 00:00–07:00, hanya 07:00–16:00, dengan pin/engulf + konfirmasi.
+- **Regime filter**: ADX H1 ≥ 24, slope EMA21 H1 ≥ 0,18×ATR, dan chop M1 ≤ 5 cross/30 bar.
 - **News filter**: blokir entry 15 menit sebelum / 10 menit sesudah rilis high-impact, dan flatten 2 menit sebelum rilis.
 - **Partial TP 50% di +1R**, sisa posisi dikunci minimal +0.2R, lalu BE/trailing ATR.
 - **Weak-entry exit**, **stagnation exit**, melawan trend H1, dan spread filter.
@@ -72,6 +74,8 @@
 | Max entry | 6/menit · 45/jam |
 | Cooldown per pair | 45 detik |
 | Loss beruntun | cooldown 15 menit + risk throttle |
+
+> Rekomendasi forward test: risk **0,1%**, max **12** posisi (**2** per pair), session **ALL**.
 
 Semua bisa diubah dari **Pengaturan** atau lewat Telegram.
 
@@ -119,6 +123,18 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 **Free update** untuk semua pengguna lisensi.
 
+## Changelog V1.2.0
+
+- Filter **BB 0,50 + VWAP** pada entry EMA 9/21: buy hanya di paruh bawah upper band dan di atas VWAP; sell dicerminkan.
+- Entry kedua **range Asia**: retracement 23,6–61,8% dari range 00:00–07:00, window 07:00–16:00, pin/engulf + H1 bias/regime + konfirmasi.
+- **H1 lookahead fix**: bias/regime memakai H1 terakhir yang sudah close.
+- Urutan konfirmasi 1 bar disamakan dengan harness backtest.
+- **Export PNG**: tombol download di kartu kurva ekuitas dan kalender P&L; share card 2160×2160 berisi branding, periode, P&L, winrate, PF, drawdown, dan badge DEMO/REAL.
+- Journal mencatat `entry_type` (ema/asia), `bb_pos`, `vwap`, dan `asia_hi/lo/retr`.
+- Flag baru: `--bb-band-max`, `--no-vwap-filter`, `--no-asia-range`, `--asia-zone-lo`, `--asia-zone-hi`.
+- Hasil backtest 2 bulan (12 pair): 142 trade, +16,58R, PF 1,34. Ini riset, bukan jaminan profit.
+- Versi aplikasi dan halaman lisensi menjadi 1.2.0.
+
 ## Changelog V1.1.1
 
 - Font dashboard diperbesar +2px agar lebih nyaman dibaca.
@@ -163,4 +179,4 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**HFT Alpha-Trade V1.1.1** · Free update · WhatsApp **+62 856-2712-193**
+**HFT Alpha-Trade V1.2.0** · Free update · WhatsApp **+62 856-2712-193**
