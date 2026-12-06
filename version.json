@@ -1,19 +1,18 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "released": "2026-12-07",
-  "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/main/AlphaTrade.exe",
-  "sha256": "8AEEDEF2E7D54776D8E5A86ADD2267302DFD7B0CB2550C36B4396F9CD65E5406",
-  "size": 102442623,
+  "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/Alpha-Trade-Release/main/AlphaTrade.exe",
+  "sha256": "0EA7E0BF9D7E7B98AE030E2BC5720083136005CD4CE0933F2F2FC70305D5D4C8",
+  "size": 102444629,
   "notes": [
-    "Rilis Alpha Trade V1.3.0.",
-    "Satu aplikasi dengan dua mode: Scalping dan Intraday.",
-    "Mode switch, menu per mode, dan ARM per mode; kedua engine boleh aktif bersamaan.",
-    "Intraday SMC CORE 9: chart candle, zona supply/demand/FVG/OB, sinyal entry/SL/TP1/TP2.",
-    "Dashboard Intraday dengan equity curve, kalender P&L, dan toggle Semua (gabungan).",
-    "Satu lisensi Alpha Trade untuk Scalping dan Intraday.",
-    "Telegram satu bot dengan laporan Scalping saja, Intraday saja, atau gabungan.",
-    "Export/share PNG di kedua mode; nomor WhatsApp dihapus dari gambar.",
-    "Perbaikan UI: switch tidak reset/overlap, chart lebih bersih, garis balance di equity.",
-    "File rilis sekarang AlphaTrade.exe."
+    "Rilis Alpha Trade V1.3.1.",
+    "Preset risiko Intraday: Konservatif, Moderat, Agresif, Custom.",
+    "Semua parameter Intraday dapat diubah user: risk, max open, corr cap, daily stop, spread, BE offset, BE commission/buffer, trailing ATR, deviation, magic, pair, news.",
+    "UI switch tidak reset/overlap; chart dan equity balance line dirapikan.",
+    "Export/share PNG di Scalping dan Intraday; nomor WhatsApp dihapus dari gambar.",
+    "Telegram satu bot dengan 3 model laporan: Scalping, Intraday, atau gabungan.",
+    "Satu lisensi Alpha Trade untuk kedua mode.",
+    "README + screenshot UI baru.",
+    "Repo publik: Alpha-Trade-Release."
   ]
 }

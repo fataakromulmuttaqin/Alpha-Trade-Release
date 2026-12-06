@@ -2,7 +2,7 @@
 
 **Aplikasi MT5 dual-mode — Scalping & Intraday — dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.3.0** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.3.1** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -20,17 +20,21 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `AlphaTrade.exe` · **102,442,623 bytes** · **SHA-256** `8AEEDEF2E7D54776D8E5A86ADD2267302DFD7B0CB2550C36B4396F9CD65E5406`
+**File:** `AlphaTrade.exe` · **102,444,629 bytes** · **SHA-256** `0EA7E0BF9D7E7B98AE030E2BC5720083136005CD4CE0933F2F2FC70305D5D4C8`
 
 ## Tampilan
 
-![Dashboard](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/dashboard_dark.png)
+![Scalping Dashboard](docs/screens/alpha_scalping.png)
 
-![Light + Rupiah](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/dashboard_light_idr.png)
+![Intraday Trading](docs/screens/alpha_intraday_trading.png)
 
-![Aktivasi lisensi](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/license_gate.png)
+![Intraday Dashboard — gabungan Scalping + Intraday](docs/screens/alpha_intraday_dashboard.png)
 
-![Pilih pair](https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/assets/pair_picker.png)
+![News & Kalender Ekonomi](docs/screens/alpha_news.png)
+
+![Zona & Risk](docs/screens/alpha_zones.png)
+
+![Pengaturan Intraday + preset risiko](docs/screens/alpha_intraday_settings.png)
 
 ## Fitur GUI
 
@@ -39,6 +43,7 @@
 - **Dual mode**: pilih **Scalping** atau **Intraday** di sidebar; tiap mode punya ARMED/STANDBY sendiri dan boleh aktif bersamaan.
 - **Dashboard lengkap**: net P&L, winrate, profit factor, max drawdown, total trade, P&L hari ini, kurva ekuitas, kalender harian, posisi terbuka, sinyal per pair, dan log live.
 - **Intraday**: chart candle, zona supply/demand/FVG/OB, News, Zona & Risk, dan Pengaturan Intraday; equity/calendar dengan toggle **Semua**.
+- **Preset risiko Intraday**: **Konservatif / Moderat / Agresif / Custom**; semua parameter tetap bisa diubah manual.
 - **Export PNG**: tersedia di Scalping dan Intraday — preview share card 2160×2160, **Simpan sebagai**, simpan cepat, salin gambar, dan share WhatsApp/Telegram/X. Nomor WhatsApp tidak lagi dicetak di gambar.
 - **Tombol refresh** di header untuk memuat ulang data kapan saja.
 - **Sinyal & kondisi live**: H1 bias (`Up`/`Down`), ADX, slope, chop, spread, dan status entry diperbarui tiap siklus; jam update ditampilkan di kartu sinyal.
@@ -127,6 +132,16 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 - Data, lisensi, journal, dan konfigurasi Telegram tetap aman.
 
 **Free update** untuk semua pengguna lisensi.
+
+## Changelog V1.3.1
+
+- **Preset risiko Intraday**: Konservatif, Moderat, Agresif, dan Custom.
+- Semua parameter Intraday dapat diubah user: risk, max open, correlation cap, daily stop, spread, BE offset, BE commission/buffer, trailing ATR, deviation, magic, pair, dan news filter.
+- Switch UI tidak reset/overlap; chart dan equity balance line dirapikan.
+- README memakai screenshot UI Alpha Trade terbaru.
+- Telegram 3 model diverifikasi: Scalping saja, Intraday saja, dan gabungan.
+- Repo publik berganti nama menjadi **Alpha-Trade-Release**.
+- Versi **1.3.1**.
 
 ## Changelog V1.3.0
 
@@ -225,4 +240,4 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**Alpha Trade V1.3.0** · Free update · WhatsApp **+62 856-2712-193**
+**Alpha Trade V1.3.1** · Free update · WhatsApp **+62 856-2712-193**
