@@ -2,7 +2,7 @@
 
 **Scalper MT5 human-paced dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.2.0** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.2.1** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -20,7 +20,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `hft_alpha_trade.exe` · **29.255.566 bytes** · **SHA-256** `FC20C2E1FF7D0FF17241EFF2A8125FF16881653EDA3F1B005F438CA03BF88FDD`
+**File:** `hft_alpha_trade.exe` · **29.256.213 bytes** · **SHA-256** `892D679B242DA017C376F0D3DFD8058AC2C6966B6B5AB56BC8794DCF01AFB20C`
 
 ## Tampilan
 
@@ -60,26 +60,26 @@
 - **News filter**: blokir entry 15 menit sebelum / 10 menit sesudah rilis high-impact, dan flatten 2 menit sebelum rilis.
 - **Partial TP 50% di +1R**, sisa posisi dikunci minimal +0.2R, lalu BE/trailing ATR.
 - **Weak-entry exit**, **stagnation exit**, melawan trend H1, dan spread filter.
-- **Adaptive risk**, extreme-trend cap, risk throttle setelah loss beruntun.
+- **Risk 0,1% fixed** (adaptive bisa diaktifkan), extreme-trend cap, risk throttle setelah loss beruntun.
 - **Human-paced**: batas entry per menit/jam, cooldown per pair, minimum hold.
 
 ## Guardrails
 
 | Guardrail | Default |
 |---|---:|
-| Risk per trade | 0.2% (adaptive 0.1%) |
-| Max posisi | 9 (3 per pair) |
+| Risk per trade | 0.1% (fixed; adaptive off) |
+| Max posisi | 12 (2 per pair) |
+| Session | ALL |
 | Daily stop | 2% |
 | Peak trailing stop | 3% dari puncak hari |
 | Max entry | 6/menit · 45/jam |
 | Cooldown per pair | 45 detik |
 | Loss beruntun | cooldown 15 menit + risk throttle |
 
-> Default aplikasi: risk **0,2%** adaptive, max **9** posisi (**3** per pair), session **London–NY**.
+> Default aplikasi: risk **0,1%** (adaptive off), max **12** posisi (**2** per pair), session **ALL**.
 >
-> Rekomendasi forward test: risk **0,1%**, max **12** posisi (**2** per pair), session **ALL**.
+> Semua default bisa diubah di **Pengaturan** atau lewat Telegram.
 
-Semua bisa diubah dari **Pengaturan** atau lewat Telegram.
 
 ## Telegram
 
@@ -124,6 +124,11 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 - Data, lisensi, journal, dan konfigurasi Telegram tetap aman.
 
 **Free update** untuk semua pengguna lisensi.
+
+## Changelog V1.2.1
+
+- Default aplikasi disamakan dengan config live: **risk 0,1%** (adaptive off), **max 12 posisi** (**2 per pair**), **session ALL**.
+- User tetap bisa mengubah risk, adaptive, max posisi, dan sesi di **Pengaturan** atau lewat Telegram.
 
 ## Changelog V1.2.0
 
@@ -181,4 +186,4 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**HFT Alpha-Trade V1.2.0** · Free update · WhatsApp **+62 856-2712-193**
+**HFT Alpha-Trade V1.2.1** · Free update · WhatsApp **+62 856-2712-193**

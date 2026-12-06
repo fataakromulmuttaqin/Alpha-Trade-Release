@@ -1,11 +1,13 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "released": "2026-12-06",
   "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/main/hft_alpha_trade.exe",
-  "sha256": "FC20C2E1FF7D0FF17241EFF2A8125FF16881653EDA3F1B005F438CA03BF88FDD",
-  "size": 29255566,
+  "sha256": "892D679B242DA017C376F0D3DFD8058AC2C6966B6B5AB56BC8794DCF01AFB20C",
+  "size": 29256213,
   "notes": [
-    "Rilis HFT-Alpha-Trade V1.2.0.",
+    "Rilis HFT-Alpha-Trade V1.2.1.",
+    "Default aplikasi disamakan dengan config live: risk 0,1% (adaptive off), max 12 posisi (2 per pair), session ALL.",
+    "User tetap bisa mengubah risk, adaptive, max posisi, dan sesi di Pengaturan atau lewat Telegram.",
     "Filter BB 0,50 + VWAP pada entry EMA 9/21: buy hanya di paruh bawah upper band dan di atas VWAP; sell dicerminkan.",
     "Entry kedua range Asia: retracement 23,6-61,8% dari range 00:00-07:00, window 07:00-16:00, pin/engulf + H1 bias/regime + konfirmasi.",
     "H1 bias/regime memakai H1 terakhir yang sudah close (lookahead fix).",
@@ -14,12 +16,6 @@
     "Journal mencatat entry_type (ema/asia), bb_pos, vwap, asia_hi/lo/retr.",
     "Flag baru: --bb-band-max, --no-vwap-filter, --no-asia-range, --asia-zone-lo, --asia-zone-hi.",
     "Hasil backtest 2 bulan (12 pair): 142 trade, +16,58R, PF 1,34. Ini riset, bukan jaminan profit.",
-    "Dashboard neumorphism dark/light, responsive, resizable, sidebar drawer.",
-    "P&L, winrate, profit factor, drawdown, kurva ekuitas, kalender, posisi, sinyal, log.",
-    "Riwayat trade + kalender interaktif + log view.",
-    "Pair picker dari daftar broker dengan pencarian dan checkbox.",
-    "Gerbang lisensi dan update di GUI.",
-    "Telegram settings di GUI + perintah kontrol lengkap.",
     "Auto-update gratis dengan verifikasi SHA-256."
   ]
 }
