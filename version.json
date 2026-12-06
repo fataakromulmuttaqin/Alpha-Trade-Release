@@ -1,18 +1,18 @@
 {
-  "version": "1.2.2",
-  "released": "2026-12-06",
+  "version": "1.2.3",
+  "released": "2026-12-07",
   "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/main/hft_alpha_trade.exe",
-  "sha256": "50FA8B22D00B61E2C11FBF72AC7CCACA55CD59D1BB6661D39DC20BF50A307775",
-  "size": 29255618,
+  "sha256": "5D93053074C835CE4F24F805A042DF3122703BAA79021C638559C6A1E1160DCE",
+  "size": 29266409,
   "notes": [
-    "Rilis HFT-Alpha-Trade V1.2.2.",
-    "Pengaturan risk sekarang punya pilihan eksplisit Fixed / Adaptive.",
-    "Input Risk saat regime lemah hanya tampil saat mode Adaptive dipilih.",
-    "Mode Fixed memakai satu risk tetap (default 0,1%); mode Adaptive memakai risk strong + risk reduced yang bisa diatur user.",
-    "Default tetap: risk 0,1%, max 12 posisi (2 per pair), session ALL.",
+    "Rilis HFT-Alpha-Trade V1.2.3.",
+    "Tombol export PNG sekarang membuka preview share card terlebih dahulu.",
+    "Simpan sebagai: pilih folder dan nama file sendiri lewat dialog Windows.",
+    "Simpan cepat ke data/exports tanpa dialog.",
+    "Salin gambar dan bagikan ke WhatsApp, Telegram, atau X; gambar otomatis masuk clipboard.",
+    "Share card didesain ulang: gradient, glow, dot grid, hero P&L, metrik, chart glow, heatmap kalender, watermark.",
     "Filter BB 0,50 + VWAP pada entry EMA 9/21; entry kedua range Asia 23,6-61,8%.",
     "H1 bias/regime memakai H1 terakhir yang sudah close (lookahead fix).",
-    "Export PNG share card kurva ekuitas dan kalender P&L.",
     "Auto-update gratis dengan verifikasi SHA-256."
   ]
 }

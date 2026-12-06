@@ -2,7 +2,7 @@
 
 **Scalper MT5 human-paced dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.2.2** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.2.3** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -20,7 +20,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `hft_alpha_trade.exe` · **29.255.618 bytes** · **SHA-256** `50FA8B22D00B61E2C11FBF72AC7CCACA55CD59D1BB6661D39DC20BF50A307775`
+**File:** `hft_alpha_trade.exe` · **29,266,409 bytes** · **SHA-256** `5D93053074C835CE4F24F805A042DF3122703BAA79021C638559C6A1E1160DCE`
 
 ## Tampilan
 
@@ -37,7 +37,7 @@
 - **Neumorphism dark & light**, palet 60-30-10. Hijau/merah hanya untuk P&L.
 - **Responsif**: window menyesuaikan ukuran monitor, bisa di-resize manual (minimum 760×520). Di layar kecil sidebar menjadi drawer.
 - **Dashboard lengkap**: net P&L, winrate, profit factor, max drawdown, total trade, P&L hari ini, kurva ekuitas, kalender harian, posisi terbuka, sinyal per pair, dan log live.
-- **Export PNG**: tombol download di kartu kurva ekuitas dan kalender P&L; share card 2160×2160 dengan branding, periode, P&L, winrate, PF, drawdown, dan badge DEMO/REAL.
+- **Export PNG**: klik tombol download untuk membuka **preview** share card 2160×2160; pilih **Simpan sebagai** (folder sendiri), **Simpan cepat**, **Salin gambar**, atau **bagikan ke WhatsApp/Telegram/X**. Desain kartu memakai gradient, glow, dot grid, metrik, dan watermark.
 - **Tombol refresh** di header untuk memuat ulang data kapan saja.
 - **Sinyal & kondisi live**: H1 bias (`Up`/`Down`), ADX, slope, chop, spread, dan status entry diperbarui tiap siklus; jam update ditampilkan di kartu sinyal.
 - **Indikator Algo ON/OFF**: chip di header + banner peringatan jika mode **ARMED** tetapi AutoTrading MT5 mati.
@@ -126,6 +126,15 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 **Free update** untuk semua pengguna lisensi.
 
+## Changelog V1.2.3
+
+- Tombol export PNG sekarang membuka **preview** dulu, bukan langsung menyimpan.
+- **Simpan sebagai**: pilih folder dan nama file sendiri lewat dialog Windows.
+- **Simpan cepat**: simpan ke `data/exports` tanpa dialog.
+- **Salin gambar** dan tombol **WhatsApp / Telegram / X**; gambar otomatis masuk clipboard, tinggal tempel (Ctrl+V).
+- Share card didesain ulang: gradient background, glow, dot grid, hero P&L, kartu metrik, chart glow, heatmap kalender, dan watermark.
+- Versi **1.2.3**.
+
 ## Changelog V1.2.2
 
 - Pengaturan risk sekarang punya pilihan eksplisit **Fixed / Adaptive**.
@@ -144,7 +153,7 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 - Entry kedua **range Asia**: retracement 23,6–61,8% dari range 00:00–07:00, window 07:00–16:00, pin/engulf + H1 bias/regime + konfirmasi.
 - **H1 lookahead fix**: bias/regime memakai H1 terakhir yang sudah close.
 - Urutan konfirmasi 1 bar disamakan dengan harness backtest.
-- **Export PNG**: tombol download di kartu kurva ekuitas dan kalender P&L; share card 2160×2160 berisi branding, periode, P&L, winrate, PF, drawdown, dan badge DEMO/REAL.
+- **Export PNG**: klik tombol download untuk membuka **preview** share card 2160×2160; pilih **Simpan sebagai** (folder sendiri), **Simpan cepat**, **Salin gambar**, atau **bagikan ke WhatsApp/Telegram/X**. Desain kartu memakai gradient, glow, dot grid, metrik, dan watermark.
 - Journal mencatat `entry_type` (ema/asia), `bb_pos`, `vwap`, dan `asia_hi/lo/retr`.
 - Flag baru: `--bb-band-max`, `--no-vwap-filter`, `--no-asia-range`, `--asia-zone-lo`, `--asia-zone-hi`.
 - Hasil backtest 2 bulan (12 pair): 142 trade, +16,58R, PF 1,34. Ini riset, bukan jaminan profit.
@@ -194,4 +203,4 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**HFT Alpha-Trade V1.2.2** · Free update · WhatsApp **+62 856-2712-193**
+**HFT Alpha-Trade V1.2.3** · Free update · WhatsApp **+62 856-2712-193**
