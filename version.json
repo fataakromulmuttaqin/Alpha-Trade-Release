@@ -1,18 +1,17 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "released": "2026-12-07",
   "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/main/hft_alpha_trade.exe",
-  "sha256": "5D93053074C835CE4F24F805A042DF3122703BAA79021C638559C6A1E1160DCE",
-  "size": 29266409,
+  "sha256": "15C960DC2E82F2449F9D02B83AF5DFC7E13041B15A616864609639AC7ED22416",
+  "size": 29266368,
   "notes": [
-    "Rilis HFT-Alpha-Trade V1.2.3.",
-    "Tombol export PNG sekarang membuka preview share card terlebih dahulu.",
-    "Simpan sebagai: pilih folder dan nama file sendiri lewat dialog Windows.",
-    "Simpan cepat ke data/exports tanpa dialog.",
-    "Salin gambar dan bagikan ke WhatsApp, Telegram, atau X; gambar otomatis masuk clipboard.",
-    "Share card didesain ulang: gradient, glow, dot grid, hero P&L, metrik, chart glow, heatmap kalender, watermark.",
-    "Filter BB 0,50 + VWAP pada entry EMA 9/21; entry kedua range Asia 23,6-61,8%.",
-    "H1 bias/regime memakai H1 terakhir yang sudah close (lookahead fix).",
+    "Rilis HFT-Alpha-Trade V1.2.4.",
+    "Font share card diperbesar 2-3 px: judul, metrik, chart, footer, dan kalender.",
+    "Jumlah trade dan nominal harian di kalender lebih terbaca.",
+    "Badge akun otomatis DEMO atau LIVE mengikuti akun MT5 yang terhubung.",
+    "Preview PNG, Simpan sebagai ke folder sendiri, simpan cepat, salin gambar.",
+    "Bagikan ke WhatsApp, Telegram, atau X dengan gambar otomatis di clipboard.",
+    "Tidak ada perubahan pada logika sinyal, risk, atau pair universe.",
     "Auto-update gratis dengan verifikasi SHA-256."
   ]
 }

@@ -2,7 +2,7 @@
 
 **Scalper MT5 human-paced dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.2.3** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.2.4** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -20,7 +20,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `hft_alpha_trade.exe` · **29,266,409 bytes** · **SHA-256** `5D93053074C835CE4F24F805A042DF3122703BAA79021C638559C6A1E1160DCE`
+**File:** `hft_alpha_trade.exe` · **29,266,368 bytes** · **SHA-256** `15C960DC2E82F2449F9D02B83AF5DFC7E13041B15A616864609639AC7ED22416`
 
 ## Tampilan
 
@@ -126,6 +126,14 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 **Free update** untuk semua pengguna lisensi.
 
+## Changelog V1.2.4
+
+- Font share card diperbesar 2–3 px: judul, metrik, chart, footer, dan kalender.
+- Jumlah trade dan nominal harian di kalender sekarang lebih terbaca.
+- Badge akun otomatis **DEMO** atau **LIVE** mengikuti akun MT5 yang terhubung.
+- Tidak ada perubahan pada logika sinyal, risk, atau pair universe.
+- Versi **1.2.4**.
+
 ## Changelog V1.2.3
 
 - Tombol export PNG sekarang membuka **preview** dulu, bukan langsung menyimpan.
@@ -203,4 +211,4 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**HFT Alpha-Trade V1.2.3** · Free update · WhatsApp **+62 856-2712-193**
+**HFT Alpha-Trade V1.2.4** · Free update · WhatsApp **+62 856-2712-193**
