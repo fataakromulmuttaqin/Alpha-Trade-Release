@@ -2,7 +2,7 @@
 
 **Scalper MT5 human-paced dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.2.1** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.2.2** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -20,7 +20,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `hft_alpha_trade.exe` · **29.256.213 bytes** · **SHA-256** `892D679B242DA017C376F0D3DFD8058AC2C6966B6B5AB56BC8794DCF01AFB20C`
+**File:** `hft_alpha_trade.exe` · **29.255.618 bytes** · **SHA-256** `50FA8B22D00B61E2C11FBF72AC7CCACA55CD59D1BB6661D39DC20BF50A307775`
 
 ## Tampilan
 
@@ -49,6 +49,7 @@
 - **Mata uang akun**: nominal mengikuti mata uang akun MT5 (USD/IDR). Toggle USD/IDR mengonversi dua arah memakai kurs terbaru.
 - **Gerbang lisensi GUI** sebelum MT5/dashboard; satu lisensi berlaku untuk **Alpha-Trade + HFT-Alpha-Trade**.
 - **Auto-update GUI**: cek versi baru, download, verifikasi SHA-256, restart otomatis. Gratis untuk pengguna lisensi.
+- **Mode risk Fixed / Adaptive** di Pengaturan; input risk regime lemah muncul saat Adaptive dipilih.
 - **Telegram di Pengaturan**: token/chat/user, interval report, tombol tes kirim.
 
 ## Strategi
@@ -125,6 +126,13 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 **Free update** untuk semua pengguna lisensi.
 
+## Changelog V1.2.2
+
+- Pengaturan risk sekarang punya pilihan eksplisit **Fixed / Adaptive**.
+- Input **Risk saat regime lemah** hanya tampil saat mode Adaptive dipilih.
+- Mode Fixed memakai satu risk tetap (default 0,1%); mode Adaptive memakai risk strong + risk reduced yang bisa diatur user.
+- Default tetap: risk 0,1%, max 12 posisi (2 per pair), session ALL.
+
 ## Changelog V1.2.1
 
 - Default aplikasi disamakan dengan config live: **risk 0,1%** (adaptive off), **max 12 posisi** (**2 per pair**), **session ALL**.
@@ -186,4 +194,4 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**HFT Alpha-Trade V1.2.1** · Free update · WhatsApp **+62 856-2712-193**
+**HFT Alpha-Trade V1.2.2** · Free update · WhatsApp **+62 856-2712-193**
