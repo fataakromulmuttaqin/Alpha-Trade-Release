@@ -1,18 +1,18 @@
-﻿# HFT-Alpha-Trade
+﻿# Alpha Trade
 
-**Scalper MT5 human-paced dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
+**Aplikasi MT5 dual-mode — Scalping & Intraday — dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.2.4** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.3.0** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
 
 ## Download & Jalankan
 
-1. Download **`hft_alpha_trade.exe`** dari repo ini.
-2. Letakkan di folder yang bisa ditulis (contoh: `D:\HFT-Alpha-Trade`), **bukan** `Program Files`.
+1. Download **`AlphaTrade.exe`** dari repo ini.
+2. Letakkan di folder yang bisa ditulis (contoh: `D:\Alpha-Trade`), **bukan** `Program Files`.
 3. Pastikan **MetaTrader 5** sudah terpasang, login, dan **Algo Trading ON** (`Ctrl+E`).
-4. **Double-click `hft_alpha_trade.exe`**.
+4. **Double-click `AlphaTrade.exe`**.
 5. Backend log tampil saat load. Di gerbang lisensi console tetap terlihat agar error MT5 terbaca; setelah dashboard terbuka console otomatis disembunyikan dari layar dan taskbar.
 6. Jika belum punya lisensi, window **Aktivasi Lisensi** muncul sebelum dashboard. Paste key `ATLIC1...` lalu klik **Aktifkan**.
 7. Pilih pair dari **daftar pair broker** (bukan ketik manual), lalu klik **Simpan pair**.
@@ -20,7 +20,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `hft_alpha_trade.exe` · **29,266,368 bytes** · **SHA-256** `15C960DC2E82F2449F9D02B83AF5DFC7E13041B15A616864609639AC7ED22416`
+**File:** `AlphaTrade.exe` · **102,440,643 bytes** · **SHA-256** `92520FAD256A4DE932EE167A7A90B6BB0A406F118B3DB4C2DA6DA1656C9FCCC5`
 
 ## Tampilan
 
@@ -36,8 +36,10 @@
 
 - **Neumorphism dark & light**, palet 60-30-10. Hijau/merah hanya untuk P&L.
 - **Responsif**: window menyesuaikan ukuran monitor, bisa di-resize manual (minimum 760×520). Di layar kecil sidebar menjadi drawer.
+- **Dual mode**: pilih **Scalping** atau **Intraday** di sidebar; tiap mode punya ARMED/STANDBY sendiri dan boleh aktif bersamaan.
 - **Dashboard lengkap**: net P&L, winrate, profit factor, max drawdown, total trade, P&L hari ini, kurva ekuitas, kalender harian, posisi terbuka, sinyal per pair, dan log live.
-- **Export PNG**: klik tombol download untuk membuka **preview** share card 2160×2160; pilih **Simpan sebagai** (folder sendiri), **Simpan cepat**, **Salin gambar**, atau **bagikan ke WhatsApp/Telegram/X**. Desain kartu memakai gradient, glow, dot grid, metrik, dan watermark.
+- **Intraday**: chart candle, zona supply/demand/FVG/OB, News, Zona & Risk, dan Pengaturan Intraday; equity/calendar dengan toggle **Semua**.
+- **Export PNG**: tersedia di Scalping dan Intraday — preview share card 2160×2160, **Simpan sebagai**, simpan cepat, salin gambar, dan share WhatsApp/Telegram/X. Nomor WhatsApp tidak lagi dicetak di gambar.
 - **Tombol refresh** di header untuk memuat ulang data kapan saja.
 - **Sinyal & kondisi live**: H1 bias (`Up`/`Down`), ADX, slope, chop, spread, dan status entry diperbarui tiap siklus; jam update ditampilkan di kartu sinyal.
 - **Indikator Algo ON/OFF**: chip di header + banner peringatan jika mode **ARMED** tetapi AutoTrading MT5 mati.
@@ -47,7 +49,7 @@
 - **Pair picker**: daftar pair tradable dari broker, pencarian + checkbox, maksimal 12.
 - **Indikator MT5**: pill kecil di header — **MT5 online**, **MT5 offline**, atau **AutoTrading off**.
 - **Mata uang akun**: nominal mengikuti mata uang akun MT5 (USD/IDR). Toggle USD/IDR mengonversi dua arah memakai kurs terbaru.
-- **Gerbang lisensi GUI** sebelum MT5/dashboard; satu lisensi berlaku untuk **Alpha-Trade + HFT-Alpha-Trade**.
+- **Gerbang lisensi GUI** sebelum MT5/dashboard; satu lisensi **Alpha Trade** berlaku untuk mode **Scalping & Intraday**.
 - **Auto-update GUI**: cek versi baru, download, verifikasi SHA-256, restart otomatis. Gratis untuk pengguna lisensi.
 - **Mode risk Fixed / Adaptive** di Pengaturan; input risk regime lemah muncul saat Adaptive dipilih.
 - **Telegram di Pengaturan**: token/chat/user, interval report, tombol tes kirim.
@@ -111,7 +113,7 @@ Perubahan `/theme` dan `/currency` langsung terlihat di GUI. Perubahan setting t
 
 **Pembelian via WhatsApp:** **[+62 856-2712-193](https://wa.me/628562712193)**
 
-- **1 lisensi untuk 2 program**: Alpha-Trade dan HFT-Alpha-Trade.
+- **1 lisensi untuk 2 mode**: Scalping dan Intraday, dengan satu layar aktivasi Alpha Trade.
 - Lisensi offline Ed25519, terikat ke akun MT5 saat verifikasi.
 - UI menampilkan key tersensor + sisa masa aktif.
 - Lisensi expired / akun MT5 tidak cocok / jam PC dimundurkan → aplikasi terkunci.
@@ -125,6 +127,18 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 - Data, lisensi, journal, dan konfigurasi Telegram tetap aman.
 
 **Free update** untuk semua pengguna lisensi.
+
+## Changelog V1.3.0
+
+- **Satu aplikasi, dua mode**: Scalping dan Intraday, dengan menu/tampilan yang berubah sesuai mode.
+- **ARM per mode**; kedua engine boleh aktif bersamaan dengan magic/journal terpisah.
+- **Intraday SMC CORE 9**: chart candle, zona supply/demand/FVG/OB, sinyal entry/SL/TP1/TP2, News, Zona & Risk, dan pengaturan khusus.
+- Equity/calendar Intraday + toggle **Semua** untuk gabungan Scalping + Intraday.
+- **Satu lisensi Alpha Trade** untuk semua mode.
+- **Telegram satu bot** dengan 3 model laporan: Scalping saja, Intraday saja, atau gabungan saat keduanya ARMED.
+- Export/share PNG di kedua mode; nomor WhatsApp dihapus dari gambar.
+- Perbaikan UI: switch tidak reset/overlap, chart lebih bersih, dan equity punya garis horizontal balance.
+- Nama aplikasi menjadi **Alpha Trade**; file rilis **AlphaTrade.exe**.
 
 ## Changelog V1.2.4
 
@@ -211,4 +225,4 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**HFT Alpha-Trade V1.2.4** · Free update · WhatsApp **+62 856-2712-193**
+**Alpha Trade V1.3.0** · Free update · WhatsApp **+62 856-2712-193**

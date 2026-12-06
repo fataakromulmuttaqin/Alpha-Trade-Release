@@ -1,17 +1,19 @@
 {
-  "version": "1.2.4",
+  "version": "1.3.0",
   "released": "2026-12-07",
-  "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/main/hft_alpha_trade.exe",
-  "sha256": "15C960DC2E82F2449F9D02B83AF5DFC7E13041B15A616864609639AC7ED22416",
-  "size": 29266368,
+  "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/main/AlphaTrade.exe",
+  "sha256": "92520FAD256A4DE932EE167A7A90B6BB0A406F118B3DB4C2DA6DA1656C9FCCC5",
+  "size": 102440643,
   "notes": [
-    "Rilis HFT-Alpha-Trade V1.2.4.",
-    "Font share card diperbesar 2-3 px: judul, metrik, chart, footer, dan kalender.",
-    "Jumlah trade dan nominal harian di kalender lebih terbaca.",
-    "Badge akun otomatis DEMO atau LIVE mengikuti akun MT5 yang terhubung.",
-    "Preview PNG, Simpan sebagai ke folder sendiri, simpan cepat, salin gambar.",
-    "Bagikan ke WhatsApp, Telegram, atau X dengan gambar otomatis di clipboard.",
-    "Tidak ada perubahan pada logika sinyal, risk, atau pair universe.",
-    "Auto-update gratis dengan verifikasi SHA-256."
+    "Rilis Alpha Trade V1.3.0.",
+    "Satu aplikasi dengan dua mode: Scalping dan Intraday.",
+    "Mode switch, menu per mode, dan ARM per mode; kedua engine boleh aktif bersamaan.",
+    "Intraday SMC CORE 9: chart candle, zona supply/demand/FVG/OB, sinyal entry/SL/TP1/TP2.",
+    "Dashboard Intraday dengan equity curve, kalender P&L, dan toggle Semua (gabungan).",
+    "Satu lisensi Alpha Trade untuk Scalping dan Intraday.",
+    "Telegram satu bot dengan laporan Scalping saja, Intraday saja, atau gabungan.",
+    "Export/share PNG di kedua mode; nomor WhatsApp dihapus dari gambar.",
+    "Perbaikan UI: switch tidak reset/overlap, chart lebih bersih, garis balance di equity.",
+    "File rilis sekarang AlphaTrade.exe."
   ]
 }
