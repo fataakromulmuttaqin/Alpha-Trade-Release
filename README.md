@@ -75,6 +75,8 @@
 | Cooldown per pair | 45 detik |
 | Loss beruntun | cooldown 15 menit + risk throttle |
 
+> Default aplikasi: risk **0,2%** adaptive, max **9** posisi (**3** per pair), session **London–NY**.
+>
 > Rekomendasi forward test: risk **0,1%**, max **12** posisi (**2** per pair), session **ALL**.
 
 Semua bisa diubah dari **Pengaturan** atau lewat Telegram.
