@@ -2,8 +2,8 @@
   "version": "1.3.0",
   "released": "2026-12-07",
   "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/HFT-Alpha-Trade-Release/main/AlphaTrade.exe",
-  "sha256": "92520FAD256A4DE932EE167A7A90B6BB0A406F118B3DB4C2DA6DA1656C9FCCC5",
-  "size": 102440643,
+  "sha256": "8AEEDEF2E7D54776D8E5A86ADD2267302DFD7B0CB2550C36B4396F9CD65E5406",
+  "size": 102442623,
   "notes": [
     "Rilis Alpha Trade V1.3.0.",
     "Satu aplikasi dengan dua mode: Scalping dan Intraday.",

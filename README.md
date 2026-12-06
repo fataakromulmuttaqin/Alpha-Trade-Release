@@ -20,7 +20,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `AlphaTrade.exe` · **102,440,643 bytes** · **SHA-256** `92520FAD256A4DE932EE167A7A90B6BB0A406F118B3DB4C2DA6DA1656C9FCCC5`
+**File:** `AlphaTrade.exe` · **102,442,623 bytes** · **SHA-256** `8AEEDEF2E7D54776D8E5A86ADD2267302DFD7B0CB2550C36B4396F9CD65E5406`
 
 ## Tampilan
 
