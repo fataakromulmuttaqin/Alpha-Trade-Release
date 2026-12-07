@@ -1,5 +1,17 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.3.8
+
+- Cohort data: setiap event diberi `cohort`, `app_version`, dan `config_hash` agar data antar versi/setting tidak tercampur.
+- Biaya per trade dicatat: commission, swap, spread, slippage entry/exit, dan net R setelah biaya.
+- Journal Intraday diperkaya: entry/exit, SL/TP, R, alasan close, durasi, leg TP1/TP2, commission/swap.
+- Shadow log untuk sinyal yang diambil/ditolak beserta alasannya.
+- Command `/quality`: expectancy R, PF, max DD R, MFE/MAE, per pair/sesi/tipe.
+- Command `/shadow`: ringkasan sinyal diambil/ditolak 24 jam.
+- Health snapshot + backup harian data journal/shadow/cohort.
+- Tidak ada perubahan strategi, risk, UI, preset, lisensi, atau format Telegram lain.
+- Versi **1.3.8**.
+
 ## Changelog V1.3.7
 
 - Notifikasi slippage per entry/exit dihapus.
