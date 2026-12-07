@@ -3,8 +3,8 @@
   "released": "2026-12-08",
   "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.1/AlphaTrade.exe",
   "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.1",
-  "sha256": "6CDD6032CC7B9C92751516274320704062BDC569D93B29FE9DA159D4DDA9D894",
-  "size": 89875812,
+  "sha256": "A95EDFF4B540FF562710C66836D61A20D1DAB81A58B572935F116217D61D95B9",
+  "size": 89876585,
   "notes": [
     "Rilis Alpha Trade V1.4.1.",
     "Audit penuh Pengaturan Algo: 43/43 kontrol UI dan navigasi lolos.",
