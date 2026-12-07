@@ -1,16 +1,15 @@
 {
-  "version": "1.3.3",
+  "version": "1.3.4",
   "released": "2026-12-07",
   "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/Alpha-Trade-Release/main/AlphaTrade.exe",
-  "sha256": "4B865B003E10F4A618F33A71F60216CE0CE3C37E80EF4359AEC45F0A7010D1EF",
-  "size": 89809456,
+  "sha256": "D780D2AA0F90DF91208AC7BF1304CD1CF527999E8E4C2063E7840F0CFC606661",
+  "size": 89809566,
   "notes": [
-    "Rilis Alpha Trade V1.3.3.",
-    "Membersihkan modul Alpha yang tidak terpakai: analytics.py, paper_sim.py, binance_feed.py.",
-    "Ukuran EXE turun dari 102,4 MB menjadi 89,8 MB.",
-    "mt5_feed / mt5_mcp tidak lagi bergantung pada binance_feed.",
-    "Engine scan, zona, sinyal, paper lifecycle, preset, Telegram, dan UI tetap berjalan.",
+    "Rilis Alpha Trade V1.3.4.",
+    "Notifikasi Telegram saat entry Intraday benar-benar terjadi (PAPER / LIVE DEMO / REAL).",
+    "Pesan entry memuat pair, arah, entry, SL, TP1, TP2, dan tiket leg.",
     "Critical fix sinyal lama tetap aktif: hanya candle terakhir yang sudah close.",
-    "Satu lisensi Alpha Trade untuk Scalping & Intraday."
+    "Modul Alpha tidak terpakai sudah dihapus; build lebih kecil.",
+    "Preset risiko, share image, lisensi satu Alpha Trade, dan UI baru tetap tersedia."
   ]
 }
