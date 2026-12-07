@@ -1,5 +1,14 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.4.0
+
+- Menu baru **Pengaturan Algo** untuk semua parameter Scalping: pair, sesi, risk, entry, filter, exit, spread, news, dan batas eksekusi.
+- Tombol **Reset ke default Alpha Trade** mengembalikan seluruh parameter algo ke default tuning.
+- Halaman Pengaturan sekarang fokus ke Telegram, lisensi, tampilan, update, data, dan zona darurat.
+- 43 parameter algo tersimpan di `ui_prefs.json` dan dipulihkan saat aplikasi mulai.
+- Tidak ada perubahan strategi default, lisensi, atau format Telegram.
+- Versi **1.4.0**.
+
 ## Changelog V1.3.9
 
 - Command `/shadow quality` menampilkan kualitas shadow signal: TP/SL/OPEN, TP rate, proxy avg R, per filter dan per pair.

@@ -1,14 +1,15 @@
 {
-  "version": "1.3.9",
+  "version": "1.4.0",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.3.9/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.3.9",
-  "sha256": "13D0767DBB9ED90CD562197DFAB59337ED0DD949F2D03077381D618607990699",
-  "size": 89867002,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.0/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.0",
+  "sha256": "A03AC65251E5C10DA609F029CBD7FC8AF427C0F54279092B73D7C87517E3ABB4",
+  "size": 89874244,
   "notes": [
-    "Rilis Alpha Trade V1.3.9.",
-    "Command /shadow quality: kualitas shadow signal per filter dan per pair.",
-    "Menampilkan TP/SL/OPEN, TP rate, dan proxy avg R.",
-    "Tidak mengubah strategi, risk, UI, preset, lisensi, atau format Telegram lain."
+    "Rilis Alpha Trade V1.4.0.",
+    "Menu baru Pengaturan Algo: 43 parameter Scalping bisa diubah user.",
+    "Tombol Reset ke default Alpha Trade untuk mengembalikan semua parameter algo.",
+    "Halaman Pengaturan kini fokus ke Telegram, lisensi, tampilan, update, data, dan zona darurat.",
+    "Tidak mengubah strategi default, lisensi, atau format Telegram."
   ]
 }

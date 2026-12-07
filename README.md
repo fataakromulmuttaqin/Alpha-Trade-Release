@@ -4,7 +4,7 @@
 
 [![Download](https://img.shields.io/badge/Download-AlphaTrade.exe-2ea44f?logo=github)](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)
 
-**Versi 1.3.9** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.4.0** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -22,7 +22,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `AlphaTrade.exe` · **89,867,002 bytes** · **SHA-256** `13D0767DBB9ED90CD562197DFAB59337ED0DD949F2D03077381D618607990699`
+**File:** `AlphaTrade.exe` · **89,874,244 bytes** · **SHA-256** `A03AC65251E5C10DA609F029CBD7FC8AF427C0F54279092B73D7C87517E3ABB4`
 
 ## Tampilan
 
@@ -58,7 +58,9 @@
 - **Mata uang akun**: nominal mengikuti mata uang akun MT5 (USD/IDR). Toggle USD/IDR mengonversi dua arah memakai kurs terbaru.
 - **Gerbang lisensi GUI** sebelum MT5/dashboard; satu lisensi **Alpha Trade** berlaku untuk mode **Scalping & Intraday**.
 - **Auto-update GUI**: cek versi baru, download, verifikasi SHA-256, restart otomatis. Gratis untuk pengguna lisensi.
-- **Mode risk Fixed / Adaptive** di Pengaturan; input risk tambahan muncul saat Adaptive dipilih.
+- **Pengaturan Algo**: 43 parameter Scalping bisa diubah user: pair, sesi, risk, SL/TP, filter arah, spread, news, exit, dan batas eksekusi.
+- **Reset default**: satu tombol mengembalikan seluruh parameter algo ke tuning Alpha Trade. Pair dan konfigurasi teknis tidak diubah.
+- **Mode risk Fixed / Adaptive** di Pengaturan Algo; input risk tambahan muncul saat Adaptive dipilih.
 - **Telegram di Pengaturan**: token/chat/user, interval report, tombol tes kirim.
 
 ## Guardrails
@@ -126,7 +128,7 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ## Release & Changelog
 
-- Versi terbaru: **1.3.9**
+- Versi terbaru: **1.4.0**
 - Download EXE: **[GitHub Releases](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)**
 - Changelog lengkap: **[CHANGELOG.md](CHANGELOG.md)** atau halaman **Releases**.
 - Setiap rilis menyertakan `AlphaTrade.exe` sebagai asset yang bisa langsung diunduh.
@@ -152,5 +154,5 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**Alpha Trade V1.3.9** · Free update · WhatsApp **+62 856-2712-193**
+**Alpha Trade V1.4.0** · Free update · WhatsApp **+62 856-2712-193**
 
