@@ -1,17 +1,16 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "released": "2026-12-07",
   "exe": "https://raw.githubusercontent.com/fataakromulmuttaqin/Alpha-Trade-Release/main/AlphaTrade.exe",
-  "sha256": "6960EDA0FA29ED8A689B70C5EC5E8CBEE066E6AE0ED04F8E38983E73D7BBB995",
-  "size": 102444327,
+  "sha256": "4B865B003E10F4A618F33A71F60216CE0CE3C37E80EF4359AEC45F0A7010D1EF",
+  "size": 89809456,
   "notes": [
-    "Rilis Alpha Trade V1.3.2.",
-    "Critical fix: sinyal Intraday hanya dari candle terakhir yang sudah close; sinyal historis tidak dieksekusi.",
-    "Paper lifecycle sudah diuji: entry, TP1, TP2, dan SL.",
-    "Preset risiko Intraday: Konservatif, Moderat, Agresif, Custom.",
-    "Semua parameter Intraday dapat diubah user.",
-    "Telegram satu bot dengan 3 model laporan: Scalping, Intraday, atau gabungan.",
-    "Satu lisensi Alpha Trade untuk kedua mode.",
-    "Screenshot UI baru di README."
+    "Rilis Alpha Trade V1.3.3.",
+    "Membersihkan modul Alpha yang tidak terpakai: analytics.py, paper_sim.py, binance_feed.py.",
+    "Ukuran EXE turun dari 102,4 MB menjadi 89,8 MB.",
+    "mt5_feed / mt5_mcp tidak lagi bergantung pada binance_feed.",
+    "Engine scan, zona, sinyal, paper lifecycle, preset, Telegram, dan UI tetap berjalan.",
+    "Critical fix sinyal lama tetap aktif: hanya candle terakhir yang sudah close.",
+    "Satu lisensi Alpha Trade untuk Scalping & Intraday."
   ]
 }
