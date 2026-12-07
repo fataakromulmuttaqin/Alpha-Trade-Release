@@ -1,8 +1,10 @@
-﻿# Alpha Trade
+# Alpha Trade
 
-**Aplikasi MT5 dual-mode — Scalping & Intraday — dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
+**Aplikasi MT5 dual-mode â€” Scalping & Intraday â€” dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.3.4** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+[![Download](https://img.shields.io/badge/Download-AlphaTrade.exe-2ea44f?logo=github)](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)
+
+**Versi 1.3.5** Â· **Free update** Â· Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -20,7 +22,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `AlphaTrade.exe` · **89,809,566 bytes** · **SHA-256** `D780D2AA0F90DF91208AC7BF1304CD1CF527999E8E4C2063E7840F0CFC606661`
+**File:** `AlphaTrade.exe` Â· **89,810,724 bytes** Â· **SHA-256** `D0EE0DD04949D194D46B77AAB1508CBB5609803089CAEF2A0F69A2EB942E66D7`
 
 ## Tampilan
 
@@ -28,7 +30,7 @@
 
 ![Intraday Trading](docs/screens/alpha_intraday_trading.png)
 
-![Intraday Dashboard — gabungan Scalping + Intraday](docs/screens/alpha_intraday_dashboard.png)
+![Intraday Dashboard â€” gabungan Scalping + Intraday](docs/screens/alpha_intraday_dashboard.png)
 
 ![News & Kalender Ekonomi](docs/screens/alpha_news.png)
 
@@ -39,12 +41,12 @@
 ## Fitur GUI
 
 - **Neumorphism dark & light**, palet 60-30-10. Hijau/merah hanya untuk P&L.
-- **Responsif**: window menyesuaikan ukuran monitor, bisa di-resize manual (minimum 760×520). Di layar kecil sidebar menjadi drawer.
+- **Responsif**: window menyesuaikan ukuran monitor, bisa di-resize manual (minimum 760Ã—520). Di layar kecil sidebar menjadi drawer.
 - **Dual mode**: pilih **Scalping** atau **Intraday** di sidebar; tiap mode punya ARMED/STANDBY sendiri dan boleh aktif bersamaan.
 - **Dashboard lengkap**: net P&L, winrate, profit factor, max drawdown, total trade, P&L hari ini, kurva ekuitas, kalender harian, posisi terbuka, sinyal per pair, dan log live.
 - **Intraday**: chart candle, zona supply/demand/FVG/OB, News, Zona & Risk, dan Pengaturan Intraday; equity/calendar dengan toggle **Semua**.
 - **Preset risiko Intraday**: **Konservatif / Moderat / Agresif / Custom**; semua parameter tetap bisa diubah manual.
-- **Export PNG**: tersedia di Scalping dan Intraday — preview share card 2160×2160, **Simpan sebagai**, simpan cepat, salin gambar, dan share WhatsApp/Telegram/X. Nomor WhatsApp tidak lagi dicetak di gambar.
+- **Export PNG**: tersedia di Scalping dan Intraday â€” preview share card 2160Ã—2160, **Simpan sebagai**, simpan cepat, salin gambar, dan share WhatsApp/Telegram/X. Nomor WhatsApp tidak lagi dicetak di gambar.
 - **Tombol refresh** di header untuk memuat ulang data kapan saja.
 - **Sinyal & kondisi live**: H1 bias (`Up`/`Down`), ADX, slope, chop, spread, dan status entry diperbarui tiap siklus; jam update ditampilkan di kartu sinyal.
 - **Indikator Algo ON/OFF**: chip di header + banner peringatan jika mode **ARMED** tetapi AutoTrading MT5 mati.
@@ -52,7 +54,7 @@
 - **Kalender P&L** per hari (WIB); klik tanggal untuk melihat detail trade hari itu.
 - **Log aktivitas** dengan filter level, pencarian, dan auto-scroll.
 - **Pair picker**: daftar pair tradable dari broker, pencarian + checkbox, maksimal 12.
-- **Indikator MT5**: pill kecil di header — **MT5 online**, **MT5 offline**, atau **AutoTrading off**.
+- **Indikator MT5**: pill kecil di header â€” **MT5 online**, **MT5 offline**, atau **AutoTrading off**.
 - **Mata uang akun**: nominal mengikuti mata uang akun MT5 (USD/IDR). Toggle USD/IDR mengonversi dua arah memakai kurs terbaru.
 - **Gerbang lisensi GUI** sebelum MT5/dashboard; satu lisensi **Alpha Trade** berlaku untuk mode **Scalping & Intraday**.
 - **Auto-update GUI**: cek versi baru, download, verifikasi SHA-256, restart otomatis. Gratis untuk pengguna lisensi.
@@ -63,8 +65,8 @@
 
 - Sinyal M1 **EMA 9/21 pullback** dengan filter **H1 bias**, **BB 0,50**, dan **VWAP**.
 - **Anti-chase**: harga tidak boleh terlalu jauh dari EMA9, dan close harus di paruh bawah upper band (buy) / paruh atas lower band (sell).
-- **Entry kedua range Asia**: retracement 23,6–61,8% dari range 00:00–07:00, hanya 07:00–16:00, dengan pin/engulf + konfirmasi.
-- **Regime filter**: ADX H1 ≥ 24, slope EMA21 H1 ≥ 0,18×ATR, dan chop M1 ≤ 5 cross/30 bar.
+- **Entry kedua range Asia**: retracement 23,6â€“61,8% dari range 00:00â€“07:00, hanya 07:00â€“16:00, dengan pin/engulf + konfirmasi.
+- **Regime filter**: ADX H1 â‰¥ 24, slope EMA21 H1 â‰¥ 0,18Ã—ATR, dan chop M1 â‰¤ 5 cross/30 bar.
 - **News filter**: blokir entry 15 menit sebelum / 10 menit sesudah rilis high-impact, dan flatten 2 menit sebelum rilis.
 - **Partial TP 50% di +1R**, sisa posisi dikunci minimal +0.2R, lalu BE/trailing ATR.
 - **Weak-entry exit**, **stagnation exit**, melawan trend H1, dan spread filter.
@@ -80,7 +82,7 @@
 | Session | ALL |
 | Daily stop | 2% |
 | Peak trailing stop | 3% dari puncak hari |
-| Max entry | 6/menit · 45/jam |
+| Max entry | 6/menit Â· 45/jam |
 | Cooldown per pair | 45 detik |
 | Loss beruntun | cooldown 15 menit + risk throttle |
 
@@ -91,7 +93,7 @@
 
 ## Telegram
 
-Setup di **Pengaturan → Telegram**: isi bot token, chat ID, user ID, lalu **Simpan** dan **Tes kirim**.
+Setup di **Pengaturan â†’ Telegram**: isi bot token, chat ID, user ID, lalu **Simpan** dan **Tes kirim**.
 
 Perintah utama:
 
@@ -121,11 +123,11 @@ Perubahan `/theme` dan `/currency` langsung terlihat di GUI. Perubahan setting t
 - **1 lisensi untuk 2 mode**: Scalping dan Intraday, dengan satu layar aktivasi Alpha Trade.
 - Lisensi offline Ed25519, terikat ke akun MT5 saat verifikasi.
 - UI menampilkan key tersensor + sisa masa aktif.
-- Lisensi expired / akun MT5 tidak cocok / jam PC dimundurkan → aplikasi terkunci.
+- Lisensi expired / akun MT5 tidak cocok / jam PC dimundurkan â†’ aplikasi terkunci.
 
 ## Update
 
-Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. Jika ada versi baru:
+Buka **Pengaturan â†’ Cek update**, atau biarkan aplikasi mengecek saat start. Jika ada versi baru:
 
 - Tampil catatan rilis + pilihan **Nanti / Update sekarang**.
 - Download EXE baru, verifikasi SHA-256, lalu restart otomatis.
@@ -135,7 +137,7 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ## Release & Changelog
 
-- Versi terbaru: **1.3.4**
+- Versi terbaru: **1.3.5**
 - Download EXE: **[GitHub Releases](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)**
 - Changelog lengkap: **[CHANGELOG.md](CHANGELOG.md)** atau halaman **Releases**.
 - Setiap rilis menyertakan `AlphaTrade.exe` sebagai asset yang bisa langsung diunduh.
@@ -161,4 +163,5 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**Alpha Trade V1.3.4** · Free update · WhatsApp **+62 856-2712-193**
+**Alpha Trade V1.3.5** Â· Free update Â· WhatsApp **+62 856-2712-193**
+

@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.3.5
+
+- Guard sinyal candle basi di Scalping dan Intraday: sinyal dari candle closed yang terlalu tua tidak dieksekusi setelah weekend, gap data, atau restart.
+- Penanda sinyal Intraday disimpan ke `data/intraday_seen.json`; restart dalam candle yang sama tidak memicu entry duplikat.
+- Updater tahan BOM pada `version.json`.
+- Tidak ada perubahan strategi, UI, preset, lisensi, atau format Telegram.
+- Versi **1.3.5**.
+
 ## Changelog V1.3.4
 
 - Notifikasi Telegram saat entry Intraday benar-benar terjadi, untuk PAPER maupun LIVE DEMO/REAL.
