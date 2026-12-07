@@ -1,5 +1,15 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.4.2
+
+- Menu Intraday ditambah halaman **Riwayat**, **Kalender**, dan **Log**.
+- Riwayat Intraday: filter periode, pair, arah, status, pencarian, dan export CSV.
+- Kalender Intraday: grid bulanan penuh, detail trade per tanggal, dan export PNG.
+- Log Intraday: filter Signal/Trade/Status/Warn/Error, pencarian, auto-scroll, dan bersihkan log.
+- Log engine diperkaya: heartbeat status, sinyal menunggu ARM, close live, dan sinyal basi.
+- Dashboard Intraday menampilkan preview log terbaru.
+- Versi **1.4.2**.
+
 ## Changelog V1.4.1
 
 - Audit penuh setelah menu Pengaturan Algo: 43/43 kontrol UI, navigasi, simpan, reset, dan startup.

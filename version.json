@@ -1,16 +1,17 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.1/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.1",
-  "sha256": "A95EDFF4B540FF562710C66836D61A20D1DAB81A58B572935F116217D61D95B9",
-  "size": 89876585,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.2/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.2",
+  "sha256": "8CBC6751B84033A421E058C94247EF7678F0E719FB72C2CF8952273FF33E36A6",
+  "size": 89881105,
   "notes": [
-    "Rilis Alpha Trade V1.4.1.",
-    "Audit penuh Pengaturan Algo: 43/43 kontrol UI dan navigasi lolos.",
-    "config_hash mencakup seluruh parameter strategi dan exit.",
-    "Cohort baru otomatis dibuat saat versi aplikasi berubah.",
-    "Patch multi-parameter divalidasi dulu sebelum diterapkan.",
+    "Rilis Alpha Trade V1.4.2.",
+    "Menu Intraday ditambah halaman Riwayat, Kalender, dan Log.",
+    "Riwayat Intraday dengan filter dan export CSV.",
+    "Kalender Intraday dengan detail trade per tanggal.",
+    "Log Intraday dengan filter, pencarian, auto-scroll, dan bersihkan log.",
+    "Dashboard Intraday menampilkan preview log terbaru.",
     "Tidak mengubah strategi default, lisensi, atau format Telegram."
   ]
 }

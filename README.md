@@ -4,7 +4,7 @@
 
 [![Download](https://img.shields.io/badge/Download-AlphaTrade.exe-2ea44f?logo=github)](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)
 
-**Versi 1.4.1** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.4.2** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -22,7 +22,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `AlphaTrade.exe` · **89,876,585 bytes** · **SHA-256** `A95EDFF4B540FF562710C66836D61A20D1DAB81A58B572935F116217D61D95B9`
+**File:** `AlphaTrade.exe` · **89,881,105 bytes** · **SHA-256** `8CBC6751B84033A421E058C94247EF7678F0E719FB72C2CF8952273FF33E36A6`
 
 ## Tampilan
 
@@ -51,6 +51,7 @@
 - **Sinyal & kondisi live**: status sinyal dan kondisi pasar diperbarui tiap siklus; jam update ditampilkan di kartu sinyal.
 - **Indikator Algo ON/OFF**: chip di header + banner peringatan jika mode **ARMED** tetapi AutoTrading MT5 mati.
 - **Riwayat trade** dengan filter periode/pair + export CSV.
+- **Intraday journal & log**: halaman Riwayat, Kalender, dan Log khusus Intraday; filter, export CSV, dan log sinyal/entry/close/status engine.
 - **Kalender P&L** per hari (WIB); klik tanggal untuk melihat detail trade hari itu.
 - **Log aktivitas** dengan filter level, pencarian, dan auto-scroll.
 - **Pair picker**: daftar pair tradable dari broker, pencarian + checkbox, maksimal 12.
@@ -128,7 +129,7 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ## Release & Changelog
 
-- Versi terbaru: **1.4.1**
+- Versi terbaru: **1.4.2**
 - Download EXE: **[GitHub Releases](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)**
 - Changelog lengkap: **[CHANGELOG.md](CHANGELOG.md)** atau halaman **Releases**.
 - Setiap rilis menyertakan `AlphaTrade.exe` sebagai asset yang bisa langsung diunduh.
@@ -154,5 +155,5 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**Alpha Trade V1.4.1** · Free update · WhatsApp **+62 856-2712-193**
+**Alpha Trade V1.4.2** · Free update · WhatsApp **+62 856-2712-193**
 
