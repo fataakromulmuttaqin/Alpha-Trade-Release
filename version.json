@@ -1,15 +1,16 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.0/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.0",
-  "sha256": "A03AC65251E5C10DA609F029CBD7FC8AF427C0F54279092B73D7C87517E3ABB4",
-  "size": 89874244,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.1/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.1",
+  "sha256": "6CDD6032CC7B9C92751516274320704062BDC569D93B29FE9DA159D4DDA9D894",
+  "size": 89875812,
   "notes": [
-    "Rilis Alpha Trade V1.4.0.",
-    "Menu baru Pengaturan Algo: 43 parameter Scalping bisa diubah user.",
-    "Tombol Reset ke default Alpha Trade untuk mengembalikan semua parameter algo.",
-    "Halaman Pengaturan kini fokus ke Telegram, lisensi, tampilan, update, data, dan zona darurat.",
+    "Rilis Alpha Trade V1.4.1.",
+    "Audit penuh Pengaturan Algo: 43/43 kontrol UI dan navigasi lolos.",
+    "config_hash mencakup seluruh parameter strategi dan exit.",
+    "Cohort baru otomatis dibuat saat versi aplikasi berubah.",
+    "Patch multi-parameter divalidasi dulu sebelum diterapkan.",
     "Tidak mengubah strategi default, lisensi, atau format Telegram."
   ]
 }

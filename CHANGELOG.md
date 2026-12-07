@@ -1,5 +1,14 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.4.1
+
+- Audit penuh setelah menu Pengaturan Algo: 43/43 kontrol UI, navigasi, simpan, reset, dan startup.
+- `config_hash` sekarang mencakup seluruh parameter strategi/exit.
+- Cohort baru otomatis dibuat saat versi aplikasi berubah.
+- Patch multi-parameter divalidasi dulu; patch gagal tidak mengubah engine.
+- Batas bawah `max_spread_atr` menjadi 0,05 agar nilai 0 tidak menghentikan entry tanpa disadari.
+- Versi **1.4.1**.
+
 ## Changelog V1.4.0
 
 - Menu baru **Pengaturan Algo** untuk semua parameter Scalping: pair, sesi, risk, entry, filter, exit, spread, news, dan batas eksekusi.
