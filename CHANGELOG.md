@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.3.6
+
+- Notifikasi Telegram slippage untuk Scalping (entry/exit) dan Intraday (entry + exit monitor): selisih harga, poin MT5, dan estimasi biaya/hemat.
+- Notifikasi entry Intraday menampilkan harga fill vs request.
+- Alert dikirim hanya jika slippage material, agar tidak spam.
+- Tidak ada perubahan strategi, risk, UI, preset, lisensi, atau format Telegram lain.
+- Versi **1.3.6**.
+
 ## Changelog V1.3.5
 
 - Guard sinyal candle basi di Scalping dan Intraday: sinyal dari candle closed yang terlalu tua tidak dieksekusi setelah weekend, gap data, atau restart.
