@@ -1,15 +1,15 @@
 {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "released": "2026-12-07",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.3.6/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.3.6",
-  "sha256": "C992310730F38D4E75446C38D8BABE3E2FFAA32C6A59AFB0E44E6CFE195047F5",
-  "size": 89822674,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.3.7/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.3.7",
+  "sha256": "9CCED76164084B12E2D275B1F253E1A694F6463A2AFF09C0D86BA5E5A906FE05",
+  "size": 89826108,
   "notes": [
-    "Rilis Alpha Trade V1.3.6.",
-    "Notifikasi Telegram slippage untuk Scalping entry/exit dan Intraday entry/exit.",
-    "Notifikasi menampilkan selisih harga, poin MT5, dan estimasi biaya/hemat.",
-    "Alert hanya untuk slippage material agar tidak spam.",
+    "Rilis Alpha Trade V1.3.7.",
+    "Notifikasi slippage per entry/exit dihapus.",
+    "Slippage diakumulasi per pair di report periodik (default 1 jam).",
+    "Report menampilkan jumlah entry/exit, total poin MT5, dan estimasi biaya/hemat per pair.",
     "Tidak ada perubahan strategi, risk, UI, preset, lisensi, atau format Telegram lain."
   ]
 }

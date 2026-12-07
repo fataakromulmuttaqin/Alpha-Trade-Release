@@ -4,7 +4,7 @@
 
 [![Download](https://img.shields.io/badge/Download-AlphaTrade.exe-2ea44f?logo=github)](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)
 
-**Versi 1.3.6** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.3.7** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -22,7 +22,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `AlphaTrade.exe` · **89,822,674 bytes** · **SHA-256** `C992310730F38D4E75446C38D8BABE3E2FFAA32C6A59AFB0E44E6CFE195047F5`
+**File:** `AlphaTrade.exe` · **89,826,108 bytes** · **SHA-256** `9CCED76164084B12E2D275B1F253E1A694F6463A2AFF09C0D86BA5E5A906FE05`
 
 ## Tampilan
 
@@ -137,7 +137,7 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ## Release & Changelog
 
-- Versi terbaru: **1.3.6**
+- Versi terbaru: **1.3.7**
 - Download EXE: **[GitHub Releases](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)**
 - Changelog lengkap: **[CHANGELOG.md](CHANGELOG.md)** atau halaman **Releases**.
 - Setiap rilis menyertakan `AlphaTrade.exe` sebagai asset yang bisa langsung diunduh.
@@ -163,5 +163,5 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**Alpha Trade V1.3.6** · Free update · WhatsApp **+62 856-2712-193**
+**Alpha Trade V1.3.7** · Free update · WhatsApp **+62 856-2712-193**
 

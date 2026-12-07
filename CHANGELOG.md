@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.3.7
+
+- Notifikasi slippage per entry/exit dihapus.
+- Slippage diakumulasi per pair dan dimasukkan ke report periodik (default tiap 1 jam).
+- Report menampilkan jumlah entry/exit, total poin MT5, dan estimasi biaya/hemat per pair.
+- Tidak ada perubahan strategi, risk, UI, preset, lisensi, atau format Telegram lain.
+- Versi **1.3.7**.
+
 ## Changelog V1.3.6
 
 - Notifikasi Telegram slippage untuk Scalping (entry/exit) dan Intraday (entry + exit monitor): selisih harga, poin MT5, dan estimasi biaya/hemat.
