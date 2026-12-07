@@ -44,11 +44,11 @@
 - **Responsif**: window menyesuaikan ukuran monitor, bisa di-resize manual (minimum 760×520). Di layar kecil sidebar menjadi drawer.
 - **Dual mode**: pilih **Scalping** atau **Intraday** di sidebar; tiap mode punya ARMED/STANDBY sendiri dan boleh aktif bersamaan.
 - **Dashboard lengkap**: net P&L, winrate, profit factor, max drawdown, total trade, P&L hari ini, kurva ekuitas, kalender harian, posisi terbuka, sinyal per pair, dan log live.
-- **Intraday**: chart candle, zona supply/demand/FVG/OB, News, Zona & Risk, dan Pengaturan Intraday; equity/calendar dengan toggle **Semua**.
+- **Intraday**: chart candle, zona, News, Zona & Risk, dan Pengaturan Intraday; equity/calendar dengan toggle **Semua**.
 - **Preset risiko Intraday**: **Konservatif / Moderat / Agresif / Custom**; semua parameter tetap bisa diubah manual.
 - **Export PNG**: tersedia di Scalping dan Intraday — preview share card 2160×2160, **Simpan sebagai**, simpan cepat, salin gambar, dan share WhatsApp/Telegram/X. Nomor WhatsApp tidak lagi dicetak di gambar.
 - **Tombol refresh** di header untuk memuat ulang data kapan saja.
-- **Sinyal & kondisi live**: H1 bias (`Up`/`Down`), ADX, slope, chop, spread, dan status entry diperbarui tiap siklus; jam update ditampilkan di kartu sinyal.
+- **Sinyal & kondisi live**: status sinyal dan kondisi pasar diperbarui tiap siklus; jam update ditampilkan di kartu sinyal.
 - **Indikator Algo ON/OFF**: chip di header + banner peringatan jika mode **ARMED** tetapi AutoTrading MT5 mati.
 - **Riwayat trade** dengan filter periode/pair + export CSV.
 - **Kalender P&L** per hari (WIB); klik tanggal untuk melihat detail trade hari itu.
@@ -58,20 +58,8 @@
 - **Mata uang akun**: nominal mengikuti mata uang akun MT5 (USD/IDR). Toggle USD/IDR mengonversi dua arah memakai kurs terbaru.
 - **Gerbang lisensi GUI** sebelum MT5/dashboard; satu lisensi **Alpha Trade** berlaku untuk mode **Scalping & Intraday**.
 - **Auto-update GUI**: cek versi baru, download, verifikasi SHA-256, restart otomatis. Gratis untuk pengguna lisensi.
-- **Mode risk Fixed / Adaptive** di Pengaturan; input risk regime lemah muncul saat Adaptive dipilih.
+- **Mode risk Fixed / Adaptive** di Pengaturan; input risk tambahan muncul saat Adaptive dipilih.
 - **Telegram di Pengaturan**: token/chat/user, interval report, tombol tes kirim.
-
-## Strategi
-
-- Sinyal M1 **EMA 9/21 pullback** dengan filter **H1 bias**, **BB 0,50**, dan **VWAP**.
-- **Anti-chase**: harga tidak boleh terlalu jauh dari EMA9, dan close harus di paruh bawah upper band (buy) / paruh atas lower band (sell).
-- **Entry kedua range Asia**: retracement 23,6–61,8% dari range 00:00–07:00, hanya 07:00–16:00, dengan pin/engulf + konfirmasi.
-- **Regime filter**: ADX H1 ≥ 24, slope EMA21 H1 ≥ 0,18×ATR, dan chop M1 ≤ 5 cross/30 bar.
-- **News filter**: blokir entry 15 menit sebelum / 10 menit sesudah rilis high-impact, dan flatten 2 menit sebelum rilis.
-- **Partial TP 50% di +1R**, sisa posisi dikunci minimal +0.2R, lalu BE/trailing ATR.
-- **Weak-entry exit**, **stagnation exit**, melawan trend H1, dan spread filter.
-- **Risk 0,1% fixed** (adaptive bisa diaktifkan), extreme-trend cap, risk throttle setelah loss beruntun.
-- **Human-paced**: batas entry per menit/jam, cooldown per pair, minimum hold.
 
 ## Guardrails
 

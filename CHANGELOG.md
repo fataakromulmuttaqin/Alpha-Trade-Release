@@ -46,7 +46,7 @@
 ## Changelog V1.3.1
 
 - **Preset risiko Intraday**: Konservatif, Moderat, Agresif, dan Custom.
-- Semua parameter Intraday dapat diubah user: risk, max open, correlation cap, daily stop, spread, BE offset, BE commission/buffer, trailing ATR, deviation, magic, pair, dan news filter.
+- Semua parameter Intraday dapat diubah user.
 - Switch UI tidak reset/overlap; chart dan equity balance line dirapikan.
 - README memakai screenshot UI Alpha Trade terbaru.
 - Telegram 3 model diverifikasi: Scalping saja, Intraday saja, dan gabungan.
@@ -57,7 +57,7 @@
 
 - **Satu aplikasi, dua mode**: Scalping dan Intraday, dengan menu/tampilan yang berubah sesuai mode.
 - **ARM per mode**; kedua engine boleh aktif bersamaan dengan magic/journal terpisah.
-- **Intraday SMC CORE 9**: chart candle, zona supply/demand/FVG/OB, sinyal entry/SL/TP1/TP2, News, Zona & Risk, dan pengaturan khusus.
+- **Intraday engine**: chart candle, zona, sinyal, News, Zona & Risk, dan pengaturan khusus.
 - Equity/calendar Intraday + toggle **Semua** untuk gabungan Scalping + Intraday.
 - **Satu lisensi Alpha Trade** untuk semua mode.
 - **Telegram satu bot** dengan 3 model laporan: Scalping saja, Intraday saja, atau gabungan saat keduanya ARMED.
@@ -85,8 +85,8 @@
 ## Changelog V1.2.2
 
 - Pengaturan risk sekarang punya pilihan eksplisit **Fixed / Adaptive**.
-- Input **Risk saat regime lemah** hanya tampil saat mode Adaptive dipilih.
-- Mode Fixed memakai satu risk tetap (default 0,1%); mode Adaptive memakai risk strong + risk reduced yang bisa diatur user.
+- Input **Risk tambahan** hanya tampil saat mode Adaptive dipilih.
+- Mode Fixed memakai satu risk tetap; mode Adaptive memakai dua level risk yang bisa diatur user.
 - Default tetap: risk 0,1%, max 12 posisi (2 per pair), session ALL.
 
 ## Changelog V1.2.1
@@ -96,14 +96,10 @@
 
 ## Changelog V1.2.0
 
-- Filter **BB 0,50 + VWAP** pada entry EMA 9/21: buy hanya di paruh bawah upper band dan di atas VWAP; sell dicerminkan.
-- Entry kedua **range Asia**: retracement 23,6–61,8% dari range 00:00–07:00, window 07:00–16:00, pin/engulf + H1 bias/regime + konfirmasi.
-- **H1 lookahead fix**: bias/regime memakai H1 terakhir yang sudah close.
-- Urutan konfirmasi 1 bar disamakan dengan harness backtest.
+- Peningkatan filter entry Scalping.
+- Perbaikan logika konfirmasi entry.
+- Perbaikan konsistensi sinyal terhadap candle yang sudah close.
 - **Export PNG**: klik tombol download untuk membuka **preview** share card 2160×2160; pilih **Simpan sebagai** (folder sendiri), **Simpan cepat**, **Salin gambar**, atau **bagikan ke WhatsApp/Telegram/X**. Desain kartu memakai gradient, glow, dot grid, metrik, dan watermark.
-- Journal mencatat `entry_type` (ema/asia), `bb_pos`, `vwap`, dan `asia_hi/lo/retr`.
-- Flag baru: `--bb-band-max`, `--no-vwap-filter`, `--no-asia-range`, `--asia-zone-lo`, `--asia-zone-hi`.
-- Hasil backtest 2 bulan (12 pair): 142 trade, +16,58R, PF 1,34. Ini riset, bukan jaminan profit.
 - Versi aplikasi dan halaman lisensi menjadi 1.2.0.
 
 ## Changelog V1.1.1
@@ -111,7 +107,7 @@
 - Font dashboard diperbesar +2px agar lebih nyaman dibaca.
 - Tombol **refresh** di header GUI.
 - Indikator **Algo ON/OFF** + banner peringatan saat ARMED tetapi AutoTrading MT5 off.
-- Sinyal & kondisi live: H1 bias `Up`/`Down`, ADX, slope, chop, spread, status, plus jam update.
+- Sinyal & kondisi live diperbarui tiap siklus; jam update ditampilkan.
 - Console Windows Terminal lebih andal disembunyikan setelah dashboard; console tetap terlihat di gerbang lisensi agar error MT5 terbaca.
 - Stabilitas WebView2: atribut API diprivatkan supaya tidak ada introspeksi COM dari thread salah.
 - Versi aplikasi dan halaman lisensi menjadi 1.1.1.
