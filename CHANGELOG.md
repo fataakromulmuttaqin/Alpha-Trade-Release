@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.3.9
+
+- Command `/shadow quality` menampilkan kualitas shadow signal: TP/SL/OPEN, TP rate, proxy avg R, per filter dan per pair.
+- Data diambil dari `shadow_review.jsonl` dan `shadow_signals.jsonl`; tidak mengubah entry engine.
+- Tetap memakai proxy SL/TP 1,5/2,0 ATR, bukan hasil entry final.
+- Tidak ada perubahan strategi, risk, UI, preset, lisensi, atau format Telegram lain.
+- Versi **1.3.9**.
+
 ## Changelog V1.3.8
 
 - Cohort data: setiap event diberi `cohort`, `app_version`, dan `config_hash` agar data antar versi/setting tidak tercampur.
