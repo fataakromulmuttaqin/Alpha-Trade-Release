@@ -2,7 +2,7 @@
 
 **Aplikasi MT5 dual-mode — Scalping & Intraday — dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
-**Versi 1.3.1** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.3.2** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -20,7 +20,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `AlphaTrade.exe` · **102,444,629 bytes** · **SHA-256** `0EA7E0BF9D7E7B98AE030E2BC5720083136005CD4CE0933F2F2FC70305D5D4C8`
+**File:** `AlphaTrade.exe` · **102,444,327 bytes** · **SHA-256** `6960EDA0FA29ED8A689B70C5EC5E8CBEE066E6AE0ED04F8E38983E73D7BBB995`
 
 ## Tampilan
 
@@ -133,6 +133,12 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 **Free update** untuk semua pengguna lisensi.
 
+## Changelog V1.3.2
+
+- **Critical fix**: engine Intraday hanya mengeksekusi sinyal dari candle terakhir yang sudah close; sinyal historis lama tidak dipakai.
+- Paper lifecycle sudah diuji: entry, TP1, TP2, dan SL.
+- Versi **1.3.2**.
+
 ## Changelog V1.3.1
 
 - **Preset risiko Intraday**: Konservatif, Moderat, Agresif, dan Custom.
@@ -240,4 +246,4 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**Alpha Trade V1.3.1** · Free update · WhatsApp **+62 856-2712-193**
+**Alpha Trade V1.3.2** · Free update · WhatsApp **+62 856-2712-193**
