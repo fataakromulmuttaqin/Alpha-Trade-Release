@@ -1,16 +1,16 @@
 {
-  "version": "1.4.14",
-  "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.14/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.14",
-  "sha256": "E3450BE113B0DE188C79FC11FB5EC9DF679CC11B922E593B9F4891A08087FACC",
-  "size": 89948155,
+  "version": "1.4.15",
+  "released": "2026-12-09",
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.15/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.15",
+  "sha256": "23723AD995E9566D252DB2D80EB0C9819EE690FAAB79CD73B92D06A7F4F01A4A",
+  "size": 89951152,
   "notes": [
-    "Rilis Alpha Trade V1.4.14.",
-    "P/L hari ini sekarang menghitung floating Intraday, bukan hanya Scalping.",
-    "Bagian Intraday menampilkan Floating dan Total hari ini (realized + floating).",
-    "Persentase P/L dihitung dari P/L trading, bukan perubahan equity yang bisa terdistorsi deposit.",
-    "Posisi paper menampilkan P/L floating per posisi.",
-    "Tidak ada perubahan logika entry, exit, atau risk."
+    "Rilis Alpha Trade V1.4.15.",
+    "Kalkulator: toggle Mode lot Scalping Risk-based / Fixed 0,01.",
+    "Mode fixed: risiko 0,01 lot per pair, total risk max_open, total semua pair, dan kategori Aman/Hati-hati/Bahaya.",
+    "Kolom baru Risk setting min dan Modal min per pair.",
+    "Warning merah kalau total fixed-lot risk > daily stop. Tombol Terapkan dinonaktifkan di mode fixed karena engine masih risk-based.",
+    "Tidak ada perubahan logika entry, exit, atau risk engine."
   ]
 }
