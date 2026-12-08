@@ -1,16 +1,15 @@
 {
-  "version": "1.4.6",
+  "version": "1.4.7",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.6/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.6",
-  "sha256": "24DC74504CB9E1A0F93C8729815062933D0BB838BB39C49AA3EFE8AF330906EC",
-  "size": 89916114,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.7/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.7",
+  "sha256": "91D4EF4AF5905C5E13789A2A47111212B61989583D5BD45B8F9DE20FDB0F6EFA",
+  "size": 89915037,
   "notes": [
-    "Rilis Alpha Trade V1.4.6.",
-    "Halaman Kualitas Data: perbandingan config_hash, distribusi MFE/MAE, dan funnel shadow reject.",
-    "Panel Margin & Exposure live: margin used/free/level, notional per pair, net eksposur per mata uang.",
-    "Telemetri header: broker ping, umur tick terakhir, dan drift jam PC.",
-    "Posisi paper Intraday dikecualikan dari margin/exposure live.",
+    "Rilis Alpha Trade V1.4.7.",
+    "Perbaikan net eksposur mata uang untuk pair Intraday seperti USDCAD.",
+    "Leg quote memakai harga pair sendiri bila quote tidak tersedia di tick Scalping.",
+    "Termasuk fitur V1.4.6: Kualitas Data, Margin & Exposure, dan telemetri.",
     "Tidak ada perubahan logika strategi, risk, entry, atau exit."
   ]
 }
