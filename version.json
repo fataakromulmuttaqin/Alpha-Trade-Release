@@ -1,16 +1,16 @@
 {
-  "version": "1.4.13",
+  "version": "1.4.14",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.13/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.13",
-  "sha256": "291FEF706816A73772B3FAE82D3D7A8F9EFA5E58B123C0C5AB60B3C3B751F766",
-  "size": 89945360,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.14/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.14",
+  "sha256": "E3450BE113B0DE188C79FC11FB5EC9DF679CC11B922E593B9F4891A08087FACC",
+  "size": 89948155,
   "notes": [
-    "Rilis Alpha Trade V1.4.13.",
-    "Halaman Kalkulator: masukkan balance, tipe akun, kurs, dan profil risiko; setting Scalping/Intraday dihitung otomatis.",
-    "Kalkulator menampilkan pair OK/SKIP, risk aktual, modal minimum XAU, dan preset JSON.",
-    "Tombol Terapkan ke Alpha Trade menerapkan risk, max open, daily stop, peak drawdown, pair, sesi, filter, dan setting Intraday sekaligus.",
-    "Penerapan hanya saat Scalping & Intraday STANDBY.",
-    "Tidak ada perubahan logika strategi, entry, exit, atau risk engine."
+    "Rilis Alpha Trade V1.4.14.",
+    "P/L hari ini sekarang menghitung floating Intraday, bukan hanya Scalping.",
+    "Bagian Intraday menampilkan Floating dan Total hari ini (realized + floating).",
+    "Persentase P/L dihitung dari P/L trading, bukan perubahan equity yang bisa terdistorsi deposit.",
+    "Posisi paper menampilkan P/L floating per posisi.",
+    "Tidak ada perubahan logika entry, exit, atau risk."
   ]
 }
