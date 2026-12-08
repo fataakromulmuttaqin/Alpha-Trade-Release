@@ -1,15 +1,15 @@
 {
-  "version": "1.4.11",
+  "version": "1.4.12",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.11/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.11",
-  "sha256": "3583B1E5A1950F1967D520E50A1E39BF02A69801B7F7EDA8BA9B69F411C0132A",
-  "size": 89930667,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.12/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.12",
+  "sha256": "D1BDEC0B987F01FBF322716D8E43259C9F2025F1185A7A6B5C129836BA60A79F",
+  "size": 89930525,
   "notes": [
-    "Rilis Alpha Trade V1.4.11.",
-    "Chart Intraday menampilkan garis Entry, SL, TP1/TP2 untuk posisi pada pair chart.",
-    "Posisi Scalping ikut tampil jika pair chart sama; label S/I saat kedua engine aktif.",
-    "Foot chart menampilkan jumlah posisi dan legenda warna.",
+    "Rilis Alpha Trade V1.4.12.",
+    "Candle terakhir chart Intraday bergerak mengikuti tick server setiap ~2 detik.",
+    "High/low/close diperbarui tanpa menunggu refresh zones 15 detik.",
+    "Candle provisional dipertahankan saat refresh official belum memuat bucket berjalan.",
     "Tidak ada perubahan logika strategi, risk, entry, atau exit."
   ]
 }
