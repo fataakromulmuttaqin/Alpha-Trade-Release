@@ -1,16 +1,15 @@
 {
-  "version": "1.4.8",
+  "version": "1.4.9",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.8/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.8",
-  "sha256": "3C08C1ED85CC2FA1C69190426A1A298691B075D290880ADAEDEC55E1E2BABC14",
-  "size": 89923406,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.9/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.9",
+  "sha256": "DB389BA25EE1163C2B36B22981CCB616815CD3770A2DE222655F82EFBEA08E04",
+  "size": 89925767,
   "notes": [
-    "Rilis Alpha Trade V1.4.8.",
-    "Funnel Kualitas Data: key kind/bar, taken/overlap, EXPIRED, guard data korup.",
-    "Exposure Intraday cross-pair: rate graph AUDCAD/AUDNZD dan HKD untuk HK50.",
-    "Telemetri hanya simbol aktif, umur tick terlama, dan tick tanpa timestamp.",
-    "Cost avg, label Avg net R, keyboard row, dan refresh analytics diperbaiki.",
+    "Rilis Alpha Trade V1.4.9.",
+    "Follow-up V1.4.8: /shadow quality dan shadow_analysis memisahkan taken/overlap.",
+    "Empty state Net R menampilkan —.",
+    "Perbaikan funnel, exposure cross-pair, dan telemetri dari V1.4.8 tetap termasuk.",
     "Tidak ada perubahan logika strategi, risk, entry, atau exit."
   ]
 }
