@@ -1,15 +1,16 @@
 {
-  "version": "1.4.7",
+  "version": "1.4.8",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.7/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.7",
-  "sha256": "91D4EF4AF5905C5E13789A2A47111212B61989583D5BD45B8F9DE20FDB0F6EFA",
-  "size": 89915037,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.8/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.8",
+  "sha256": "3C08C1ED85CC2FA1C69190426A1A298691B075D290880ADAEDEC55E1E2BABC14",
+  "size": 89923406,
   "notes": [
-    "Rilis Alpha Trade V1.4.7.",
-    "Perbaikan net eksposur mata uang untuk pair Intraday seperti USDCAD.",
-    "Leg quote memakai harga pair sendiri bila quote tidak tersedia di tick Scalping.",
-    "Termasuk fitur V1.4.6: Kualitas Data, Margin & Exposure, dan telemetri.",
+    "Rilis Alpha Trade V1.4.8.",
+    "Funnel Kualitas Data: key kind/bar, taken/overlap, EXPIRED, guard data korup.",
+    "Exposure Intraday cross-pair: rate graph AUDCAD/AUDNZD dan HKD untuk HK50.",
+    "Telemetri hanya simbol aktif, umur tick terlama, dan tick tanpa timestamp.",
+    "Cost avg, label Avg net R, keyboard row, dan refresh analytics diperbaiki.",
     "Tidak ada perubahan logika strategi, risk, entry, atau exit."
   ]
 }
