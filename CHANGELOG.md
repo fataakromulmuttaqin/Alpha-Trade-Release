@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.4.5
+
+- Optimasi Asia range: zona retracement sekarang bisa diatur di Pengaturan Algo.
+- Default tetap 0,236–0,618; preferensi aktif diuji di 0,236–0,750.
+- Backtest portofolio BB 0,60 + Asia 0,236–0,750: 134 trade, +29,19R, WR 59,0%, PF 1,70, max DD -3,94R.
+- Analisis pair: tidak ada pair tambahan yang layak; BTC/USOIL/UK100 Asia negatif, AUDUSD/USDCAD/NZDUSD spread/ATR terlalu tinggi.
+- Versi **1.4.5**.
+
 ## Changelog V1.4.4
 
 - Perbaikan hide console/Windows Terminal untuk build PyInstaller onefile.

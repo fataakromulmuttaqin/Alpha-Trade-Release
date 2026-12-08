@@ -1,14 +1,15 @@
 {
-  "version": "1.4.4",
+  "version": "1.4.5",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.4/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.4",
-  "sha256": "236D5CBEBB027FDE02A9FF1490B3DE8459936B7B371964C05ED23679D8222D44",
-  "size": 89883170,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.5/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.5",
+  "sha256": "75BE30B3781F51D2486EFC6EF3AA9CDB2B4673E42A05272619C6E19ABE8A8B50",
+  "size": 89882739,
   "notes": [
-    "Rilis Alpha Trade V1.4.4.",
-    "Perbaikan hide console/Windows Terminal untuk build PyInstaller onefile.",
-    "Console tidak lagi tampil setelah dashboard siap.",
-    "Tidak mengubah strategi default, risk, lisensi, atau format Telegram."
+    "Rilis Alpha Trade V1.4.5.",
+    "Optimasi Asia range: zona retracement bisa diatur.",
+    "Preferensi aktif 0,236–0,750; default tetap 0,236–0,618.",
+    "Backtest portofolio BB 0,60 + Asia 0,750: 134 trade, +29,19R, WR 59,0%, PF 1,70, max DD -3,94R.",
+    "Tidak ada pair tambahan yang layak dari analisis spread/ATR."
   ]
 }
