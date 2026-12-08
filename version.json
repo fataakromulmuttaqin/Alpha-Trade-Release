@@ -1,15 +1,14 @@
 {
-  "version": "1.4.9",
+  "version": "1.4.10",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.9/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.9",
-  "sha256": "DB389BA25EE1163C2B36B22981CCB616815CD3770A2DE222655F82EFBEA08E04",
-  "size": 89925767,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.10/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.10",
+  "sha256": "32F6ABEB97CE6F722FF7E8F312E98D23B71638EEED2B60A34FBA57B05C830B03",
+  "size": 89928874,
   "notes": [
-    "Rilis Alpha Trade V1.4.9.",
-    "Follow-up V1.4.8: /shadow quality dan shadow_analysis memisahkan taken/overlap.",
-    "Empty state Net R menampilkan —.",
-    "Perbaikan funnel, exposure cross-pair, dan telemetri dari V1.4.8 tetap termasuk.",
+    "Rilis Alpha Trade V1.4.10.",
+    "/positions sekarang menampilkan posisi Scalping + Intraday (TP1/TP2, P/L, SL/TP).",
+    "Label /status dan /report diperjelas menjadi Posisi Scalping.",
     "Tidak ada perubahan logika strategi, risk, entry, atau exit."
   ]
 }
