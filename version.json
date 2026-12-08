@@ -1,14 +1,15 @@
 {
-  "version": "1.4.10",
+  "version": "1.4.11",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.10/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.10",
-  "sha256": "32F6ABEB97CE6F722FF7E8F312E98D23B71638EEED2B60A34FBA57B05C830B03",
-  "size": 89928874,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.11/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.11",
+  "sha256": "3583B1E5A1950F1967D520E50A1E39BF02A69801B7F7EDA8BA9B69F411C0132A",
+  "size": 89930667,
   "notes": [
-    "Rilis Alpha Trade V1.4.10.",
-    "/positions sekarang menampilkan posisi Scalping + Intraday (TP1/TP2, P/L, SL/TP).",
-    "Label /status dan /report diperjelas menjadi Posisi Scalping.",
+    "Rilis Alpha Trade V1.4.11.",
+    "Chart Intraday menampilkan garis Entry, SL, TP1/TP2 untuk posisi pada pair chart.",
+    "Posisi Scalping ikut tampil jika pair chart sama; label S/I saat kedua engine aktif.",
+    "Foot chart menampilkan jumlah posisi dan legenda warna.",
     "Tidak ada perubahan logika strategi, risk, entry, atau exit."
   ]
 }
