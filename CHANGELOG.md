@@ -1,5 +1,14 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.4.3
+
+- Panel **Market Regime** di dashboard Scalping.
+- Label per pair: `TRENDING UP`, `TRENDING DOWN`, `SIDEWAYS`, `MIXED`, `CHOPPY`.
+- Ringkasan jumlah pair per regime dan detail ADX/slope/chop.
+- Klasifikasi memakai threshold yang sama dengan filter engine.
+- Log aktivitas dipindah ke lebar penuh di bawah panel.
+- Versi **1.4.3**.
+
 ## Changelog V1.4.2
 
 - Menu Intraday ditambah halaman **Riwayat**, **Kalender**, dan **Log**.

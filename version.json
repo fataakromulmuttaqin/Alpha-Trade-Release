@@ -1,17 +1,15 @@
 {
-  "version": "1.4.2",
+  "version": "1.4.3",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.2/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.2",
-  "sha256": "8CBC6751B84033A421E058C94247EF7678F0E719FB72C2CF8952273FF33E36A6",
-  "size": 89881105,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.3/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.3",
+  "sha256": "EC978C9D00D5E63FE713DD5FE8DD6EA2DA3C60A05E58CA8DA5359D0641BD7456",
+  "size": 89882636,
   "notes": [
-    "Rilis Alpha Trade V1.4.2.",
-    "Menu Intraday ditambah halaman Riwayat, Kalender, dan Log.",
-    "Riwayat Intraday dengan filter dan export CSV.",
-    "Kalender Intraday dengan detail trade per tanggal.",
-    "Log Intraday dengan filter, pencarian, auto-scroll, dan bersihkan log.",
-    "Dashboard Intraday menampilkan preview log terbaru.",
-    "Tidak mengubah strategi default, lisensi, atau format Telegram."
+    "Rilis Alpha Trade V1.4.3.",
+    "Panel Market Regime di dashboard Scalping.",
+    "Label TRENDING UP/DOWN, SIDEWAYS, MIXED, CHOPPY per pair.",
+    "Ringkasan regime dan detail ADX/slope/chop.",
+    "Tidak mengubah strategi default, risk, lisensi, atau format Telegram."
   ]
 }
