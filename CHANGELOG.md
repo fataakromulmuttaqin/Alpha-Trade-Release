@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.4.4
+
+- Perbaikan hide console/Windows Terminal untuk build PyInstaller onefile.
+- Waktu pembuatan terminal sekarang dibandingkan dengan proses bootloader, bukan hanya proses Python child.
+- Console tidak lagi tampil setelah dashboard siap.
+- Tidak ada perubahan strategi, risk, UI, lisensi, atau format Telegram.
+- Versi **1.4.4**.
+
 ## Changelog V1.4.3
 
 - Panel **Market Regime** di dashboard Scalping.

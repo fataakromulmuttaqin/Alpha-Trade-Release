@@ -1,15 +1,14 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.3/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.3",
-  "sha256": "EC978C9D00D5E63FE713DD5FE8DD6EA2DA3C60A05E58CA8DA5359D0641BD7456",
-  "size": 89882636,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.4/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.4",
+  "sha256": "236D5CBEBB027FDE02A9FF1490B3DE8459936B7B371964C05ED23679D8222D44",
+  "size": 89883170,
   "notes": [
-    "Rilis Alpha Trade V1.4.3.",
-    "Panel Market Regime di dashboard Scalping.",
-    "Label TRENDING UP/DOWN, SIDEWAYS, MIXED, CHOPPY per pair.",
-    "Ringkasan regime dan detail ADX/slope/chop.",
+    "Rilis Alpha Trade V1.4.4.",
+    "Perbaikan hide console/Windows Terminal untuk build PyInstaller onefile.",
+    "Console tidak lagi tampil setelah dashboard siap.",
     "Tidak mengubah strategi default, risk, lisensi, atau format Telegram."
   ]
 }
