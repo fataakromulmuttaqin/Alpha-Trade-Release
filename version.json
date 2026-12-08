@@ -1,15 +1,16 @@
 {
-  "version": "1.4.12",
+  "version": "1.4.13",
   "released": "2026-12-08",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.12/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.12",
-  "sha256": "D1BDEC0B987F01FBF322716D8E43259C9F2025F1185A7A6B5C129836BA60A79F",
-  "size": 89930525,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.13/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.13",
+  "sha256": "291FEF706816A73772B3FAE82D3D7A8F9EFA5E58B123C0C5AB60B3C3B751F766",
+  "size": 89945360,
   "notes": [
-    "Rilis Alpha Trade V1.4.12.",
-    "Candle terakhir chart Intraday bergerak mengikuti tick server setiap ~2 detik.",
-    "High/low/close diperbarui tanpa menunggu refresh zones 15 detik.",
-    "Candle provisional dipertahankan saat refresh official belum memuat bucket berjalan.",
-    "Tidak ada perubahan logika strategi, risk, entry, atau exit."
+    "Rilis Alpha Trade V1.4.13.",
+    "Halaman Kalkulator: masukkan balance, tipe akun, kurs, dan profil risiko; setting Scalping/Intraday dihitung otomatis.",
+    "Kalkulator menampilkan pair OK/SKIP, risk aktual, modal minimum XAU, dan preset JSON.",
+    "Tombol Terapkan ke Alpha Trade menerapkan risk, max open, daily stop, peak drawdown, pair, sesi, filter, dan setting Intraday sekaligus.",
+    "Penerapan hanya saat Scalping & Intraday STANDBY.",
+    "Tidak ada perubahan logika strategi, entry, exit, atau risk engine."
   ]
 }
