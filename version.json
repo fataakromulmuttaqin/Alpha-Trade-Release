@@ -1,19 +1,17 @@
 {
-  "version": "1.5.0",
-  "released": "2026-12-09",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.0/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.0",
-  "sha256": "836649EC4A7F39B4C4D885DBE7A66BF08F1860D87439532565BF2B9F57284733",
-  "size": 90033381,
+  "version": "1.5.1",
+  "released": "2026-12-10",
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.1/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.1",
+  "sha256": "49379D3172306B2AC41D609F72351A44A71646209E4CEA5049985333E8C45D21",
+  "size": 90033921,
   "notes": [
-    "Rilis Alpha Trade V1.5.0.",
-    "Empat strategi dalam satu UI: Alpha Trade, SMC Confluence, SMC Trend, dan Intraday.",
-    "ARM/STANDBY independen: aktifkan satu, dua, tiga, atau semuanya sekaligus.",
-    "Config per strategi: pair, risk, fixed lot, sesi, filter, cap, news, dan exit.",
-    "Stats all-time per strategi dan tag riwayat A / SMC / SMC-T / Intraday.",
-    "SMC Trend: SMC M5 + M15, filter ADX H1 >=20 / slope +/-0,10, cap 4 M5 + 2 M15.",
-    "SMC Confluence: SMC M15 + H1, cap 4 M15 + 2 H1, demo-only.",
-    "Telegram /report, /positions, /stats, /status menampilkan ringkasan semua engine.",
-    "Perbaikan rekognisi TF setelah restart, P/L harian termasuk Intraday, dan tampilan setting per engine."
+    "Rilis Alpha Trade V1.5.1.",
+    "Deteksi data basi: banner peringatan dan KPI redup saat engine berhenti memperbarui data lebih dari 10 detik.",
+    "Render History, Logs, dan grafik ekuitas hanya saat konten berubah: seleksi teks stabil, CPU turun.",
+    "Polling pintar: refresh berhenti saat jendela minimize; percobaan ulang otomatis tiap 5 detik setelah 5 kegagalan koneksi.",
+    "Aksesibilitas modal: fokus terkunci di dalam dialog dan kembali ke tombol pemicu setelah ditutup.",
+    "Tombol refresh manual kini jujur melaporkan data basi; snapshot tidak lagi dibangun di thread UI.",
+    "Bersih-bersih internal: fungsi dan file build lama yang tidak terpakai dihapus."
   ]
 }

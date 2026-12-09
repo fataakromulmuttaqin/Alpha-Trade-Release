@@ -1,5 +1,15 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.1
+
+- **Deteksi data basi**: kalau engine berhenti memperbarui data lebih dari 10 detik, GUI menampilkan banner peringatan dan meredupkan KPI, bukan diam-diam menampilkan angka beku.
+- **Render lebih efisien**: halaman History, Logs, dan grafik ekuitas hanya dirender saat kontennya berubah. Seleksi teks saat menyalin angka tidak lagi ter-reset setiap detik, dan beban CPU turun.
+- **Polling pintar**: refresh berhenti saat jendela minimize, jalan lagi saat dibuka; setelah 5 kegagalan koneksi beruntun, otomatis mencoba ulang tiap 5 detik sampai pulih.
+- **Aksesibilitas modal**: fokus terkunci di dalam dialog (Tab tidak keluar ke belakang) dan kembali ke tombol pemicu setelah dialog ditutup.
+- Perbaikan kecil: tombol refresh manual kini jujur melaporkan "data basi" ketika engine tidak merespons; snapshot tidak lagi dibangun di thread UI saat aplikasi baru dibuka.
+- Bersih-bersih internal: fungsi dan file build lama yang tidak terpakai dihapus.
+- Versi **1.5.1**.
+
 ## Changelog V1.5.0
 
 - **Empat strategi dalam satu UI**: Alpha Trade, SMC Confluence, SMC Trend, dan Intraday.
