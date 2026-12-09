@@ -1,17 +1,19 @@
 {
-  "version": "1.4.16",
+  "version": "1.5.0",
   "released": "2026-12-09",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.16/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.16",
-  "sha256": "BF6C678EA32E8C3F9E90BBD347EDCE50FE74DD3556618034007E2D4FADDA669D",
-  "size": 89988531,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.0/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.0",
+  "sha256": "836649EC4A7F39B4C4D885DBE7A66BF08F1860D87439532565BF2B9F57284733",
+  "size": 90033381,
   "notes": [
-    "Rilis Alpha Trade V1.4.16.",
-    "Switch engine Scalping: OFF = Alpha Trade, ON = SMC Confluence (demo-only).",
-    "SMC Confluence: SMC no-sweep H1 + konfirmasi proxy S&O, SL zona/sweep, TP 2R, time exit 24 jam, satu posisi per pair.",
-    "Statistik per engine dan tag Alpha/SMC di riwayat trade.",
-    "Rekonsiliasi close manual MT5 / close otomatis: posisi dan P/L tetap tercatat walau deal exit bermagic 0.",
-    "Dashboard memakai posisi broker sebagai sumber kebenaran; posisi yang sudah close tidak tertinggal.",
-    "Tidak ada perubahan pada engine Intraday."
+    "Rilis Alpha Trade V1.5.0.",
+    "Empat strategi dalam satu UI: Alpha Trade, SMC Confluence, SMC Trend, dan Intraday.",
+    "ARM/STANDBY independen: aktifkan satu, dua, tiga, atau semuanya sekaligus.",
+    "Config per strategi: pair, risk, fixed lot, sesi, filter, cap, news, dan exit.",
+    "Stats all-time per strategi dan tag riwayat A / SMC / SMC-T / Intraday.",
+    "SMC Trend: SMC M5 + M15, filter ADX H1 >=20 / slope +/-0,10, cap 4 M5 + 2 M15.",
+    "SMC Confluence: SMC M15 + H1, cap 4 M15 + 2 H1, demo-only.",
+    "Telegram /report, /positions, /stats, /status menampilkan ringkasan semua engine.",
+    "Perbaikan rekognisi TF setelah restart, P/L harian termasuk Intraday, dan tampilan setting per engine."
   ]
 }

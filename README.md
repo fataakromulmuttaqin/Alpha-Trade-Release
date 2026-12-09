@@ -1,10 +1,10 @@
 # Alpha Trade
 
-**Aplikasi MT5 dual-mode — Scalping & Intraday — dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
+**Aplikasi MT5 multi-strategy — Alpha Trade, SMC Confluence, SMC Trend, dan Intraday — dengan GUI modern, guardrails berlapis, dan kontrol penuh via Telegram.**
 
 [![Download](https://img.shields.io/badge/Download-AlphaTrade.exe-2ea44f?logo=github)](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)
 
-**Versi 1.4.16** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.5.0** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -18,15 +18,22 @@
 5. Backend log tampil saat load. Di gerbang lisensi console tetap terlihat agar error MT5 terbaca; setelah dashboard terbuka console otomatis disembunyikan dari layar dan taskbar.
 6. Jika belum punya lisensi, window **Aktivasi Lisensi** muncul sebelum dashboard. Paste key `ATLIC1...` lalu klik **Aktifkan**.
 7. Pilih pair dari **daftar pair broker** (bukan ketik manual), lalu klik **Simpan pair**.
-8. Aktifkan switch **ARMED** di kanan atas bila ingin bot membuka posisi otomatis.
+8. Buka **Pengaturan Algo → Strategi**. Ada 4 strategi: **Alpha Trade**, **SMC Confluence**, **SMC Trend**, dan **Intraday**.
+9. Klik **ARM** pada strategi yang ingin dijalankan. Bisa satu, dua, atau semuanya sekaligus; **STANDBY** untuk menghentikan entry baru.
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `AlphaTrade.exe` · **89,988,531 bytes** · **SHA-256** `BF6C678EA32E8C3F9E90BBD347EDCE50FE74DD3556618034007E2D4FADDA669D`
+**File:** `AlphaTrade.exe` · **90,033,381 bytes** · **SHA-256** `836649EC4A7F39B4C4D885DBE7A66BF08F1860D87439532565BF2B9F57284733`
 
 ## Tampilan
 
-![Scalping Dashboard](docs/screens/alpha_scalping.png)
+![Dashboard Scalping — Alpha Trade, SMC Confluence, SMC Trend, Intraday](docs/screens/alpha_scalping.png)
+
+![Kontrol strategi — ARM/STANDBY per engine dan stats per strategi](docs/screens/multi_strategy_control.png)
+
+![Pengaturan per strategi — pair, sesi, risiko, cap SMC](docs/screens/multi_strategy_settings.png)
+
+![Riwayat trade dengan tag A / SMC / SMC-T / Intraday](docs/screens/history_engine_tags.png)
 
 ![Intraday Trading](docs/screens/alpha_intraday_trading.png)
 
@@ -38,29 +45,33 @@
 
 ![Pengaturan Intraday + preset risiko](docs/screens/alpha_intraday_settings.png)
 
-## Engine Scalping — Alpha Trade vs SMC Confluence
+## Empat Strategi dalam Satu UI
 
-Mulai **V1.4.16**, engine Scalping diganti lewat switch di **Pengaturan Algo → Engine Scalping**:
+Sejak **V1.5.0**, empat strategi tersedia dalam satu dashboard dan bisa di-ARM/STANDBY sendiri-sendiri:
 
-- **OFF = Alpha Trade** — engine default: EMA9/21 pullback M1 + range Asia + filter H1/regime.
-- **ON = SMC Confluence** — engine demo-only: SMC no-sweep H1 + konfirmasi S&O, SL zona/sweep, TP 2R, satu posisi per pair.
+- **Alpha Trade** — default: EMA9/21 pullback M1 + range Asia + filter H1/regime.
+- **SMC Confluence** — demo-only: SMC no-sweep **M15 + H1**, SL zona/sweep, TP 2R.
+- **SMC Trend** — demo-only: SMC **M5 + M15** + filter regime **ADX H1 ≥20 / slope ±0,10**.
+- **Intraday** — SMC intraday multi-asset 5-gate, TP1/TP2, auto-BE, trailing ATR.
 
-| Alpha Trade (OFF) | SMC Confluence (ON) |
-|---|---|
-| ![Engine Alpha Trade](docs/screens/engine_switch_alpha.png) | ![Engine SMC Confluence](docs/screens/engine_switch_smc.png) |
+User bisa mengaktifkan **satu, dua, tiga, atau semuanya sekaligus**. Status ARM tersimpan dan dipulihkan saat restart.
 
-![Pengaturan Algo — switch engine dan statistik per engine](docs/screens/engine_settings_page.png)
+Setiap strategi punya pengaturan sendiri: **pair, risk, lot, sesi, filter, max open/cap, news, dan exit**. Di **Pengaturan Algo → Edit pengaturan**, pilih **Alpha / SMC / SMC Trend**; halaman Intraday punya pengaturan sendiri.
 
-Switch hanya bisa diubah saat Scalping **STANDBY** dan tidak ada posisi terbuka. SMC Confluence ditolak di akun real. Statistik per engine tampil di kartu engine, dan riwayat trade diberi tag **Alpha** atau **SMC**.
+Kartu **Strategi** menampilkan status, posisi, P/L hari ini, PF, dan tabel **stats all-time per strategi** (trade, WR, PF, net P/L, max DD). Riwayat trade diberi tag **A / SMC / SMC-T / Intraday**, dan laporan Telegram menampilkan ringkasan semua engine.
 
-![Riwayat trade dengan tag engine](docs/screens/history_engine_tags.png)
+Batas default: SMC Confluence **4 M15 + 2 H1**, SMC Trend **4 M5 + 2 M15**. Keduanya demo-only.
+
+![Kontrol strategi dan stats per engine](docs/screens/multi_strategy_control.png)
+
+![Pengaturan per strategi](docs/screens/multi_strategy_settings.png)
 
 ## Fitur GUI
 
 - **Neumorphism dark & light**, palet 60-30-10. Hijau/merah hanya untuk P&L.
 - **Responsif**: window menyesuaikan ukuran monitor, bisa di-resize manual (minimum 760×520). Di layar kecil sidebar menjadi drawer.
 - **Dual mode**: pilih **Scalping** atau **Intraday** di sidebar; tiap mode punya ARMED/STANDBY sendiri dan boleh aktif bersamaan.
-- **Engine switch Scalping**: **Alpha Trade** atau **SMC Confluence** (demo-only), lengkap dengan statistik per engine dan tag riwayat.
+- **Multi-strategy Scalping**: **Alpha Trade**, **SMC Confluence**, dan **SMC Trend** (dua SMC demo-only), masing-masing dengan ARM/STANDBY, config, stats, dan tag riwayat sendiri.
 - **Rekonsiliasi close broker**: posisi yang ditutup manual di MT5 atau otomatis saat restart tetap masuk journal dan statistik, termasuk deal exit bermagic 0.
 - **Dashboard lengkap**: net P&L, winrate, profit factor, max drawdown, total trade, P&L hari ini, kurva ekuitas, kalender harian, posisi terbuka, sinyal per pair, dan log live.
 - **Intraday**: chart candle, zona, News, Zona & Risk, dan Pengaturan Intraday; equity/calendar dengan toggle **Semua**.
@@ -80,8 +91,8 @@ Switch hanya bisa diubah saat Scalping **STANDBY** dan tidak ada posisi terbuka.
 - **Mata uang akun**: nominal mengikuti mata uang akun MT5 (USD/IDR). Toggle USD/IDR mengonversi dua arah memakai kurs terbaru.
 - **Gerbang lisensi GUI** sebelum MT5/dashboard; satu lisensi **Alpha Trade** berlaku untuk mode **Scalping & Intraday**.
 - **Auto-update GUI**: cek versi baru, download, verifikasi SHA-256, restart otomatis. Gratis untuk pengguna lisensi.
-- **Pengaturan Algo**: 45 parameter Scalping bisa diubah user: pair, sesi, risk, SL/TP, filter arah, spread, news, exit, dan batas eksekusi.
-- **Reset default**: satu tombol mengembalikan seluruh parameter algo ke tuning Alpha Trade. Pair dan konfigurasi teknis tidak diubah.
+- **Pengaturan Algo per strategi**: pair, sesi, risk, fixed lot, SL/TP, filter, cap SMC, spread, news, exit, dan batas eksekusi disimpan terpisah untuk Alpha/SMC/SMC Trend.
+- **Reset default**: mengembalikan parameter engine yang sedang dipilih. Pair dan konfigurasi teknis tidak diubah.
 - **Mode risk Fixed / Adaptive** di Pengaturan Algo; input risk tambahan muncul saat Adaptive dipilih.
 - **Telegram di Pengaturan**: token/chat/user, interval report, tombol tes kirim.
 
@@ -118,7 +129,7 @@ Perintah utama:
 /quality /shadow /help
 ```
 
-Perubahan `/theme` dan `/currency` langsung terlihat di GUI. Perubahan setting tersimpan dan dipakai lagi saat restart.
+`/report`, `/positions`, `/stats`, dan `/status` menampilkan ringkasan **semua engine**. Perubahan `/theme` dan `/currency` langsung terlihat di GUI; setting tersimpan dan dipakai lagi saat restart.
 
 ## Lisensi & Harga
 
@@ -150,7 +161,7 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ## Release & Changelog
 
-- Versi terbaru: **1.4.16**
+- Versi terbaru: **1.5.0**
 - Download EXE: **[GitHub Releases](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)**
 - Changelog lengkap: **[CHANGELOG.md](CHANGELOG.md)** atau halaman **Releases**.
 - Setiap rilis menyertakan `AlphaTrade.exe` sebagai asset yang bisa langsung diunduh.
@@ -176,5 +187,5 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**Alpha Trade V1.4.16** · Free update · WhatsApp **+62 856-2712-193**
+**Alpha Trade V1.5.0** · Free update · WhatsApp **+62 856-2712-193**
 

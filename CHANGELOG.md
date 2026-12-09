@@ -1,5 +1,17 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.0
+
+- **Empat strategi dalam satu UI**: Alpha Trade, SMC Confluence, SMC Trend, dan Intraday.
+- **ARM/STANDBY independen** per strategi: bisa aktif satu, dua, tiga, atau semuanya.
+- **Config per strategi**: pair, risk, fixed lot, sesi, filter, max open/cap, news, dan exit tersimpan terpisah.
+- **Stats all-time per strategi** dan tag riwayat **A / SMC / SMC-T / Intraday**.
+- **SMC Trend**: SMC M5 + M15, filter ADX H1 >=20 / slope +/-0,10, cap 4 M5 + 2 M15.
+- **SMC Confluence**: SMC M15 + H1, cap 4 M15 + 2 H1, demo-only.
+- **Telegram multi-engine**: /report, /positions, /stats, /status menampilkan ringkasan semua engine.
+- Perbaikan rekognisi TF setelah restart, P/L harian termasuk Intraday, label engine, dan tampilan setting per engine.
+- Versi **1.5.0**.
+
 ## Changelog V1.4.16
 
 - **Engine Scalping switch**: OFF = Alpha Trade, ON = SMC Confluence (demo-only).
