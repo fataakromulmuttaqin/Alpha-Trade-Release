@@ -1,16 +1,17 @@
 {
-  "version": "1.4.15",
+  "version": "1.4.16",
   "released": "2026-12-09",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.15/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.15",
-  "sha256": "23723AD995E9566D252DB2D80EB0C9819EE690FAAB79CD73B92D06A7F4F01A4A",
-  "size": 89951152,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.4.16/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.4.16",
+  "sha256": "BF6C678EA32E8C3F9E90BBD347EDCE50FE74DD3556618034007E2D4FADDA669D",
+  "size": 89988531,
   "notes": [
-    "Rilis Alpha Trade V1.4.15.",
-    "Kalkulator: toggle Mode lot Scalping Risk-based / Fixed 0,01.",
-    "Mode fixed: risiko 0,01 lot per pair, total risk max_open, total semua pair, dan kategori Aman/Hati-hati/Bahaya.",
-    "Kolom baru Risk setting min dan Modal min per pair.",
-    "Warning merah kalau total fixed-lot risk > daily stop. Tombol Terapkan dinonaktifkan di mode fixed karena engine masih risk-based.",
-    "Tidak ada perubahan logika entry, exit, atau risk engine."
+    "Rilis Alpha Trade V1.4.16.",
+    "Switch engine Scalping: OFF = Alpha Trade, ON = SMC Confluence (demo-only).",
+    "SMC Confluence: SMC no-sweep H1 + konfirmasi proxy S&O, SL zona/sweep, TP 2R, time exit 24 jam, satu posisi per pair.",
+    "Statistik per engine dan tag Alpha/SMC di riwayat trade.",
+    "Rekonsiliasi close manual MT5 / close otomatis: posisi dan P/L tetap tercatat walau deal exit bermagic 0.",
+    "Dashboard memakai posisi broker sebagai sumber kebenaran; posisi yang sudah close tidak tertinggal.",
+    "Tidak ada perubahan pada engine Intraday."
   ]
 }

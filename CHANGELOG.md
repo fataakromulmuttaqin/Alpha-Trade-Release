@@ -1,5 +1,15 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.4.16
+
+- **Engine Scalping switch**: OFF = Alpha Trade, ON = SMC Confluence (demo-only).
+- **SMC Confluence**: SMC no-sweep H1 + konfirmasi proxy S&O, SL zona/sweep, TP 2R, time exit 24 jam, satu posisi per pair.
+- Ganti engine hanya saat Scalping STANDBY dan tanpa posisi terbuka; SMC Confluence ditolak di akun real.
+- Statistik per engine di kartu Engine Scalping dan tag **Alpha/SMC** di riwayat trade.
+- **Rekonsiliasi close broker**: close manual MT5 atau close otomatis saat restart masuk journal/statistik; deal exit bermagic 0 ikut terhitung.
+- Dashboard memakai posisi broker sebagai sumber kebenaran; posisi yang sudah close tidak tertinggal di panel/exposure.
+- Versi **1.4.16**.
+
 ## Changelog V1.4.5
 
 - Optimasi Asia range: zona retracement sekarang bisa diatur di Pengaturan Algo.

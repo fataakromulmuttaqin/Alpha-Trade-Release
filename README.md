@@ -4,7 +4,7 @@
 
 [![Download](https://img.shields.io/badge/Download-AlphaTrade.exe-2ea44f?logo=github)](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)
 
-**Versi 1.4.5** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
+**Versi 1.4.16** · **Free update** · Beli lisensi: **[WhatsApp +62 856-2712-193](https://wa.me/628562712193)**
 
 > Distribusi dalam bentuk **executable Windows**. Source code tidak disertakan.
 > Screenshot di bawah memakai **data demo**, bukan akun pengguna.
@@ -22,7 +22,7 @@
 
 **Tidak perlu Python, pip, atau installer.** Cukup Windows 10/11 64-bit + MT5 + WebView2 (sudah bawaan Windows 10/11).
 
-**File:** `AlphaTrade.exe` · **89,882,739 bytes** · **SHA-256** `75BE30B3781F51D2486EFC6EF3AA9CDB2B4673E42A05272619C6E19ABE8A8B50`
+**File:** `AlphaTrade.exe` · **89,988,531 bytes** · **SHA-256** `BF6C678EA32E8C3F9E90BBD347EDCE50FE74DD3556618034007E2D4FADDA669D`
 
 ## Tampilan
 
@@ -38,11 +38,30 @@
 
 ![Pengaturan Intraday + preset risiko](docs/screens/alpha_intraday_settings.png)
 
+## Engine Scalping — Alpha Trade vs SMC Confluence
+
+Mulai **V1.4.16**, engine Scalping diganti lewat switch di **Pengaturan Algo → Engine Scalping**:
+
+- **OFF = Alpha Trade** — engine default: EMA9/21 pullback M1 + range Asia + filter H1/regime.
+- **ON = SMC Confluence** — engine demo-only: SMC no-sweep H1 + konfirmasi S&O, SL zona/sweep, TP 2R, satu posisi per pair.
+
+| Alpha Trade (OFF) | SMC Confluence (ON) |
+|---|---|
+| ![Engine Alpha Trade](docs/screens/engine_switch_alpha.png) | ![Engine SMC Confluence](docs/screens/engine_switch_smc.png) |
+
+![Pengaturan Algo — switch engine dan statistik per engine](docs/screens/engine_settings_page.png)
+
+Switch hanya bisa diubah saat Scalping **STANDBY** dan tidak ada posisi terbuka. SMC Confluence ditolak di akun real. Statistik per engine tampil di kartu engine, dan riwayat trade diberi tag **Alpha** atau **SMC**.
+
+![Riwayat trade dengan tag engine](docs/screens/history_engine_tags.png)
+
 ## Fitur GUI
 
 - **Neumorphism dark & light**, palet 60-30-10. Hijau/merah hanya untuk P&L.
 - **Responsif**: window menyesuaikan ukuran monitor, bisa di-resize manual (minimum 760×520). Di layar kecil sidebar menjadi drawer.
 - **Dual mode**: pilih **Scalping** atau **Intraday** di sidebar; tiap mode punya ARMED/STANDBY sendiri dan boleh aktif bersamaan.
+- **Engine switch Scalping**: **Alpha Trade** atau **SMC Confluence** (demo-only), lengkap dengan statistik per engine dan tag riwayat.
+- **Rekonsiliasi close broker**: posisi yang ditutup manual di MT5 atau otomatis saat restart tetap masuk journal dan statistik, termasuk deal exit bermagic 0.
 - **Dashboard lengkap**: net P&L, winrate, profit factor, max drawdown, total trade, P&L hari ini, kurva ekuitas, kalender harian, posisi terbuka, sinyal per pair, dan log live.
 - **Intraday**: chart candle, zona, News, Zona & Risk, dan Pengaturan Intraday; equity/calendar dengan toggle **Semua**.
 - **Preset risiko Intraday**: **Konservatif / Moderat / Agresif / Custom**; semua parameter tetap bisa diubah manual.
@@ -131,7 +150,7 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ## Release & Changelog
 
-- Versi terbaru: **1.4.5**
+- Versi terbaru: **1.4.16**
 - Download EXE: **[GitHub Releases](https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/latest)**
 - Changelog lengkap: **[CHANGELOG.md](CHANGELOG.md)** atau halaman **Releases**.
 - Setiap rilis menyertakan `AlphaTrade.exe` sebagai asset yang bisa langsung diunduh.
@@ -157,5 +176,5 @@ Buka **Pengaturan → Cek update**, atau biarkan aplikasi mengecek saat start. J
 
 ---
 
-**Alpha Trade V1.4.5** · Free update · WhatsApp **+62 856-2712-193**
+**Alpha Trade V1.4.16** · Free update · WhatsApp **+62 856-2712-193**
 
