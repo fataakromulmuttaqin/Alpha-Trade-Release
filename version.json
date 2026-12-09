@@ -1,17 +1,16 @@
 {
-  "version": "1.5.2",
+  "version": "1.5.3",
   "released": "2026-12-10",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.2/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.2",
-  "sha256": "8BA7A6D2A9A58CBEC4B04E6A9C25AD41678C5306451BA91EF97E30D13F04CCA2",
-  "size": 90044422,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.3/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.3",
+  "sha256": "DB42B12047C106AAC917CD146CE53BEE3E86633C18B65427F919FF84FC411351",
+  "size": 90046069,
   "notes": [
-    "Rilis Alpha Trade V1.5.2.",
-    "Engine kini membaca bentuk candle di setiap sinyal: engulfing, hammer/shooting star, morning/evening star, three soldiers/crows, doji, inside/outside bar.",
-    "Volume relatif tiap bar sinyal (x median 20 bar) ikut dicatat di log sinyal untuk analisis kualitas.",
-    "Konfirmasi opsional di Pengaturan Algo: Konfirmasi volume, Min volume relatif (default 0,9x), dan Konfirmasi pola candle. Semua nonaktif secara default.",
-    "Risk berbasis confidence: sinyal dengan konfirmasi ganda bisa memakai risk lebih besar; bukan filter, semua sinyal tetap dieksekusi.",
-    "Intraday: Risk GOLDEN terpisah untuk sinyal dengan score tertinggi.",
-    "Tidak ada perubahan strategi inti, magic number, atau format Telegram."
+    "Rilis Alpha Trade V1.5.3.",
+    "Tombol Tutup di setiap posisi terbuka pada dashboard: tutup satu posisi langsung di harga pasar, dengan konfirmasi.",
+    "Tombol Tutup semua di header kartu Posisi terbuka; hanya muncul saat ada posisi.",
+    "Posisi hasil rekonsiliasi broker tetap bisa ditutup lewat tombol (order lawan dengan magic yang sama).",
+    "Mode preview juga mendukung kedua tombol tanpa koneksi MT5.",
+    "Tidak ada perubahan strategi, magic, atau format Telegram."
   ]
 }

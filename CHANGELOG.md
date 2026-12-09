@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.3
+
+- **Tombol Tutup per posisi** di dashboard: setiap posisi terbuka punya tombol Tutup kecil di baris Entry/TP/SL; klik -> konfirmasi -> posisi ditutup di harga pasar.
+- **Tombol Tutup semua** di header kartu Posisi terbuka; hanya muncul saat ada posisi.
+- Posisi broker hasil rekonsiliasi (tanpa tracking internal) tetap bisa ditutup lewat tombol.
+- Mode preview mendukung kedua tombol tanpa koneksi MT5.
+- Versi **1.5.3**.
+
 ## Changelog V1.5.2
 
 - **Pembaca bentuk candle**: setiap sinyal kini dilabeli pola candlestick-nya (engulfing, hammer/shooting star, morning/evening star, three soldiers/crows, doji, inside/outside bar).
