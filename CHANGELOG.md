@@ -1,5 +1,15 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.2
+
+- **Pembaca bentuk candle**: setiap sinyal kini dilabeli pola candlestick-nya (engulfing, hammer/shooting star, morning/evening star, three soldiers/crows, doji, inside/outside bar).
+- **Volume relatif** tiap bar sinyal (x median 20 bar) dicatat di log sinyal.
+- **Konfirmasi opsional** di Pengaturan Algo -> Filter arah: Konfirmasi volume (tolak sinyal volume tipis), Min volume relatif, Konfirmasi pola candle. Default nonaktif.
+- **Risk berbasis confidence** (bukan filter): sinyal dengan pola searah + volume sehat bisa memakai risk lebih besar (default 0,2%); sinyal lain tetap risk normal. Tersedia untuk Alpha, SMC Confluence, SMC Trend.
+- **Intraday**: input Risk GOLDEN untuk sinyal dengan score tertinggi.
+- Tidak ada perubahan strategi inti, magic, atau format Telegram.
+- Versi **1.5.2**.
+
 ## Changelog V1.5.1
 
 - **Deteksi data basi**: kalau engine berhenti memperbarui data lebih dari 10 detik, GUI menampilkan banner peringatan dan meredupkan KPI, bukan diam-diam menampilkan angka beku.

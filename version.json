@@ -1,17 +1,17 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "released": "2026-12-10",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.1/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.1",
-  "sha256": "49379D3172306B2AC41D609F72351A44A71646209E4CEA5049985333E8C45D21",
-  "size": 90033921,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.2/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.2",
+  "sha256": "8BA7A6D2A9A58CBEC4B04E6A9C25AD41678C5306451BA91EF97E30D13F04CCA2",
+  "size": 90044422,
   "notes": [
-    "Rilis Alpha Trade V1.5.1.",
-    "Deteksi data basi: banner peringatan dan KPI redup saat engine berhenti memperbarui data lebih dari 10 detik.",
-    "Render History, Logs, dan grafik ekuitas hanya saat konten berubah: seleksi teks stabil, CPU turun.",
-    "Polling pintar: refresh berhenti saat jendela minimize; percobaan ulang otomatis tiap 5 detik setelah 5 kegagalan koneksi.",
-    "Aksesibilitas modal: fokus terkunci di dalam dialog dan kembali ke tombol pemicu setelah ditutup.",
-    "Tombol refresh manual kini jujur melaporkan data basi; snapshot tidak lagi dibangun di thread UI.",
-    "Bersih-bersih internal: fungsi dan file build lama yang tidak terpakai dihapus."
+    "Rilis Alpha Trade V1.5.2.",
+    "Engine kini membaca bentuk candle di setiap sinyal: engulfing, hammer/shooting star, morning/evening star, three soldiers/crows, doji, inside/outside bar.",
+    "Volume relatif tiap bar sinyal (x median 20 bar) ikut dicatat di log sinyal untuk analisis kualitas.",
+    "Konfirmasi opsional di Pengaturan Algo: Konfirmasi volume, Min volume relatif (default 0,9x), dan Konfirmasi pola candle. Semua nonaktif secara default.",
+    "Risk berbasis confidence: sinyal dengan konfirmasi ganda bisa memakai risk lebih besar; bukan filter, semua sinyal tetap dieksekusi.",
+    "Intraday: Risk GOLDEN terpisah untuk sinyal dengan score tertinggi.",
+    "Tidak ada perubahan strategi inti, magic number, atau format Telegram."
   ]
 }
