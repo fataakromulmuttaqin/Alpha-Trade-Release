@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.4
+
+- **Dedup lintas engine SMC**: satu posisi per simbol+arah. Confluence dan SMC Trend tidak lagi membuka entry yang sama di harga yang sama.
+- **Cooldown dedup**: jeda entry ulang simbol+arah yang sama lintas engine (default 15 menit).
+- **Anti-chase SMC**: entry ditolak bila candle reclaim sudah lebih dari 0,75 ATR dari batas zona order block/FVG.
+- Kontrol baru di Pengaturan Algo -> Kapasitas SMC; alasan skip `smc-dedup` dan `smc-chase` tercatat di log.
+- Versi **1.5.4**.
+
 ## Changelog V1.5.3
 
 - **Tombol Tutup per posisi** di dashboard: setiap posisi terbuka punya tombol Tutup kecil di baris Entry/TP/SL; klik -> konfirmasi -> posisi ditutup di harga pasar.

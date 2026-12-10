@@ -1,16 +1,17 @@
 {
-  "version": "1.5.3",
+  "version": "1.5.4",
   "released": "2026-12-10",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.3/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.3",
-  "sha256": "DB42B12047C106AAC917CD146CE53BEE3E86633C18B65427F919FF84FC411351",
-  "size": 90046069,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.4/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.4",
+  "sha256": "1BB1520D32812DA247186BEF9B4BC49506525B62773F67724E1EE3F17DEE4830",
+  "size": 90048934,
   "notes": [
-    "Rilis Alpha Trade V1.5.3.",
-    "Tombol Tutup di setiap posisi terbuka pada dashboard: tutup satu posisi langsung di harga pasar, dengan konfirmasi.",
-    "Tombol Tutup semua di header kartu Posisi terbuka; hanya muncul saat ada posisi.",
-    "Posisi hasil rekonsiliasi broker tetap bisa ditutup lewat tombol (order lawan dengan magic yang sama).",
-    "Mode preview juga mendukung kedua tombol tanpa koneksi MT5.",
-    "Tidak ada perubahan strategi, magic, atau format Telegram."
+    "Rilis Alpha Trade V1.5.4.",
+    "Dedup lintas engine SMC: satu posisi per simbol+arah. Confluence dan SMC Trend tidak lagi menumpuk entry di harga yang sama.",
+    "Cooldown dedup: jeda entry ulang simbol+arah yang sama lintas engine (default 15 menit).",
+    "Anti-chase SMC: entry ditolak bila candle reclaim sudah lebih dari 0,75 ATR dari batas zona order block/FVG.",
+    "Kontrol baru di Pengaturan Algo -> Kapasitas SMC.",
+    "Alasan skip smc-dedup dan smc-chase tercatat di log untuk evaluasi.",
+    "Tidak ada perubahan strategi inti, magic, atau format Telegram."
   ]
 }
