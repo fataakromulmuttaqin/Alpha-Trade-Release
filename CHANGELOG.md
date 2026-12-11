@@ -1,5 +1,12 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.9
+
+- **Ukuran aplikasi turun ~55%**: exe dari ~90 MB menjadi **~40,5 MB**. Build tidak lagi membundel `pandas.tests`, `scipy`, `lxml`, `sqlalchemy`, dan dependensi opsional yang tidak dipakai runtime.
+- pandas core, numpy, MetaTrader5, webview, pythonnet, cryptography, Intraday, dan Straddle tetap disertakan.
+- Exe ramping sudah diuji: Straddle 11 pair ARMED, Intraday connected, lisensi Lifetime, tanpa error import.
+- Versi **1.5.9**.
+
 ## Changelog V1.5.8
 
 - **Setting Straddle disamakan dengan RX-78**: daftar pair default kini 11 pair (`EURUSDm, GBPUSDm, USDJPYm, GBPJPYm, EURGBPm, EURJPYm, AUDUSDm, NZDUSDm, AUDJPYm, USDCADm, XAUUSDm`).

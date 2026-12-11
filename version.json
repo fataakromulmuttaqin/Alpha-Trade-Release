@@ -1,14 +1,15 @@
 {
-  "version": "1.5.8",
+  "version": "1.5.9",
   "released": "2026-12-11",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.8/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.8",
-  "sha256": "4B069855DC57C4C90A758370065335AEA30E6A770B8C95356A482CC8DC41F7A7",
-  "size": 90141660,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.9/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.9",
+  "sha256": "912CAE6C454821F827043AD7E634CD16A3045A9013846EFCD570DF4E114E845F",
+  "size": 40558168,
   "notes": [
-    "Rilis Alpha Trade V1.5.8.",
-    "Setting Straddle disamakan dengan RX-78: 11 pair, ATR hanya XAUUSDm.",
-    "Parameter lain sudah sama: lot 0,01; max posisi 8; guard harian 1%; max flips 3; cooldown; ADX 25; EMA gap 0,3; ATR ratio 0,9; kompresi 0,8; spread; max entry/jam 10; sesi auto; news on.",
-    "Magic Alpha Trade tetap 20261207, terpisah dari RX-78 777001."
+    "Rilis Alpha Trade V1.5.9.",
+    "Ukuran exe turun ~55%: dari ~90 MB menjadi ~40,5 MB.",
+    "Build tidak lagi membundel pandas tests, scipy, lxml, sqlalchemy, dan dependensi opsional yang tidak dipakai runtime.",
+    "pandas core, numpy, MetaTrader5, webview, pythonnet, cryptography, Intraday, dan Straddle tetap disertakan.",
+    "Exe ramping sudah diuji: Straddle 11 pair ARMED, Intraday connected, lisensi Lifetime."
   ]
 }
