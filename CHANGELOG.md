@@ -1,5 +1,12 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.15
+
+- **USD same-direction cap dihapus**: karena Straddle hanya XAUUSDm + EURUSDm, batas 2 posisi/pending searah USD tidak dipakai lagi.
+- Setting `Max searah USD` dihapus dari UI/Telegram; key lama dibersihkan dari `straddle_prefs.json`.
+- Guard `USD cap` di arming, posisi aktif, dan reverse order dihapus.
+- Versi **1.5.15**.
+
 ## Changelog V1.5.14
 
 - **Fokus 2 pair**: Straddle hanya scan/arm **XAUUSDm** dan **EURUSDm**.

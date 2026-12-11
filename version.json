@@ -1,14 +1,14 @@
 {
-  "version": "1.5.14",
+  "version": "1.5.15",
   "released": "2026-12-11",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.14/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.14",
-  "sha256": "AD1F58DB331F1501EFF8F0D7713B23DAAA241F512E670662C08756E630A8138B",
-  "size": 40573976,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.15/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.15",
+  "sha256": "845A8BCA07C8E988CA7470AC6C6C8FE0A44E04C0DCCED271DDC28646B1E7F90B",
+  "size": 40570804,
   "notes": [
-    "Rilis Alpha Trade V1.5.14.",
-    "Straddle hanya scan/arm XAUUSDm dan EURUSDm.",
-    "Posisi lama di pair lain tetap dikelola sampai close tanpa reverse/entry baru.",
-    "Setting lain tetap: max searah USD 2, flip tanpa batas, cut volatilitas, MFE/MAE."
+    "Rilis Alpha Trade V1.5.15.",
+    "USD same-direction cap dihapus karena Straddle hanya XAUUSDm dan EURUSDm.",
+    "Setting Max searah USD dihapus dari UI/Telegram.",
+    "Guard USD cap di arming, posisi aktif, dan reverse order dihapus."
   ]
 }
