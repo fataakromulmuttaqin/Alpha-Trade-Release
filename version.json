@@ -1,14 +1,16 @@
 {
-  "version": "1.5.6",
+  "version": "1.5.7",
   "released": "2026-12-11",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.6/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.6",
-  "sha256": "F16D6F1C49FFB5AA59C1FAACD7C419D634DE07BC731AC6E63D39BD9C6805EA62",
-  "size": 90147010,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.7/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.7",
+  "sha256": "9471277FE691451919B89E60FD8EE9711C77593D61F325E8570852E4ECB900E8",
+  "size": 90141306,
   "notes": [
-    "Rilis Alpha Trade V1.5.6.",
-    "Perbaikan status lisensi di UI: lisensi LIFETIME yang valid tidak lagi tampil 'Tidak aktif'.",
-    "Bug hanya di tampilan; gate lisensi saat startup tidak berubah.",
-    "Tidak ada perubahan strategi, magic, atau format Telegram."
+    "Rilis Alpha Trade V1.5.7.",
+    "Scalping kini hanya Straddle. Alpha Trade, SMC Confluence, dan SMC Trend dihapus dari menu Scalping.",
+    "Pengaturan Straddle lengkap di UI: pair, lot, jarak, filter regime, cooldown, dan log.",
+    "Dashboard Scalping menampilkan Straddle board dan posisi Straddle.",
+    "Build GUI windowed: tidak ada console/terminal yang ikut terbuka.",
+    "Cancel pending order diperbaiki dan eksekusi MT5 demo sudah diuji (pending, fill, close)."
   ]
 }

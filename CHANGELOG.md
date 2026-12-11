@@ -1,5 +1,16 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.7
+
+- **Scalping hanya Straddle**: kartu Alpha Trade, SMC Confluence, dan SMC Trend dihapus dari menu Scalping. Engine lama dipaksa STANDBY dan tidak bisa di-ARM dari UI.
+- **Pengaturan Straddle lengkap di UI**: pair, lot, max posisi, guard harian, max flips, max entry/jam, jarak stop/reverse, ATR, spread, trail, filter regime, sesi, news, dan cooldown. Semua tersimpan ke `data/straddle_prefs.json`.
+- **Pair picker Straddle**: daftar pair broker, maksimal 12, ganti pair mencabut pending order lama.
+- **Dashboard Scalping**: Straddle board menampilkan pending order per pair; posisi Straddle masuk tabel posisi dan exposure.
+- **Tanpa console window**: build GUI memakai mode windowed; log tetap di `data/logs/hft_ui.log`.
+- **Cancel pending diperbaiki**: membaca order live dari MT5, bukan cache, sehingga STANDBY/close aplikasi benar-benar mencabut pending order.
+- **Uji eksekusi MT5 demo**: 2 pending order, auto-arm via `tick()`, cancel bersih, market buy fill `10009`, close posisi berhasil.
+- Versi **1.5.7**.
+
 ## Changelog V1.5.6
 
 - **Status lisensi di UI diperbaiki**: dashboard tidak lagi menampilkan "Tidak aktif" untuk lisensi LIFETIME yang valid. Ini bug tampilan; gate lisensi saat startup tetap sama.
