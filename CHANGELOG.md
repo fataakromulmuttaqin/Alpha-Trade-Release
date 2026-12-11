@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.5
+
+- **Engine Straddle** di menu Scalping (port RX-78): BUY STOP + SELL STOP mengapit harga, trailing stop-reverse, lock profit bertahap, max flips, cooldown.
+- Filter sesi, ADX M15, EMA gap, ATR ratio, kompresi, spread, news, max entry/jam, max posisi, guard harian.
+- Demo-only, default STANDBY, magic sendiri `20261207`, setting di `data/straddle_prefs.json`.
+- Kartu Straddle menampilkan ARM/STANDBY, posisi, pending order, dan stats today/all.
+- Versi **1.5.5**.
+
 ## Changelog V1.5.4
 
 - **Dedup lintas engine SMC**: satu posisi per simbol+arah. Confluence dan SMC Trend tidak lagi membuka entry yang sama di harga yang sama.

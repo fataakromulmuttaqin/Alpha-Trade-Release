@@ -1,17 +1,16 @@
 {
-  "version": "1.5.4",
-  "released": "2026-12-10",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.4/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.4",
-  "sha256": "1BB1520D32812DA247186BEF9B4BC49506525B62773F67724E1EE3F17DEE4830",
-  "size": 90048934,
+  "version": "1.5.5",
+  "released": "2026-12-11",
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.5/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.5",
+  "sha256": "2FA416FB7ACF4F7FC5CB442D591911F0F967C694A42662CF735860274A216468",
+  "size": 90146834,
   "notes": [
-    "Rilis Alpha Trade V1.5.4.",
-    "Dedup lintas engine SMC: satu posisi per simbol+arah. Confluence dan SMC Trend tidak lagi menumpuk entry di harga yang sama.",
-    "Cooldown dedup: jeda entry ulang simbol+arah yang sama lintas engine (default 15 menit).",
-    "Anti-chase SMC: entry ditolak bila candle reclaim sudah lebih dari 0,75 ATR dari batas zona order block/FVG.",
-    "Kontrol baru di Pengaturan Algo -> Kapasitas SMC.",
-    "Alasan skip smc-dedup dan smc-chase tercatat di log untuk evaluasi.",
-    "Tidak ada perubahan strategi inti, magic, atau format Telegram."
+    "Rilis Alpha Trade V1.5.5.",
+    "Engine Straddle baru di menu Scalping (port dari RX-78): BUY STOP + SELL STOP, trailing stop-reverse, lock profit, max flips, cooldown.",
+    "Filter: sesi killzone, ADX M15 >=25, EMA gap, ATR ratio, kompresi M1, spread, news, max entry/jam, max posisi, guard harian.",
+    "Demo-only, default STANDBY, magic sendiri 20261207, setting di data/straddle_prefs.json.",
+    "Kartu strategi Straddle: ARM/STANDBY, posisi, pending order, stats today/all.",
+    "Catatan: history RX-78 baru 1 hari dan negatif; engine ini eksperimen."
   ]
 }
