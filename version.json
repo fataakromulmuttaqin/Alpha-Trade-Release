@@ -1,15 +1,15 @@
 {
-  "version": "1.5.10",
+  "version": "1.5.11",
   "released": "2026-12-11",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.10/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.10",
-  "sha256": "9C8A9E5A1263E04235F957CFEEA8DDED05BF27D5CF410DA05AFFAF6302637B80",
-  "size": 40567283,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.11/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.11",
+  "sha256": "99FF86CC843A4B1863CB2722B9324A13ECC93DC0DCDD5635463BF391BB6BFFEE",
+  "size": 40564527,
   "notes": [
-    "Rilis Alpha Trade V1.5.10.",
-    "Report Telegram kini memakai data Straddle: status, report, posisi/pending, stats, settings, trades.",
-    "Perintah /arm, /standby, /pairs, /session, /news, /daily, /maxopen, /closeall diarahkan ke Straddle.",
-    "/trades membaca history deals MT5 magic 20261207.",
-    "Loop Alpha/SMC di report Telegram dihapus; Intraday tetap ditampilkan."
+    "Rilis Alpha Trade V1.5.11.",
+    "Flip Straddle tidak dibatasi lagi; max_flips dihapus.",
+    "Chain hanya dipotong saat volatilitas turun atau pair melemah (ADX/EMA gap/ATR).",
+    "Saat cut, semua posisi pair ditutup, pending dicabut, lalu cooldown cut.",
+    "UI: field Max flips dihapus; Cooldown chain menjadi Cooldown setelah cut."
   ]
 }

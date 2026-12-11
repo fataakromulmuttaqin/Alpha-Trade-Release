@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.11
+
+- **Flip Straddle tidak dibatasi**: `max_flips` dihapus; chain boleh ping-pong terus selama pair aktif dan volatilitas sehat.
+- **Cut berbasis regime**: saat ATR ratio turun atau ADX/EMA gap melemah, semua posisi pair ditutup, pending dicabut, lalu cooldown cut.
+- **UI**: field Max flips dihapus; “Cooldown chain” menjadi “Cooldown setelah cut”.
+- **Telegram**: ringkasan menampilkan `flip ∞ · cut Xm`.
+- Versi **1.5.11**.
+
 ## Changelog V1.5.10
 
 - **Report Telegram memakai Straddle**: `/status`, `/report`, `/positions`, `/stats`, `/settings`, dan `/trades` membaca snapshot Straddle (mode, 11 pair, pending, posisi, stats today/all, setting, log terakhir).
