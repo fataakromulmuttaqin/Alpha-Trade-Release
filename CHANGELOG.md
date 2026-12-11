@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.10
+
+- **Report Telegram memakai Straddle**: `/status`, `/report`, `/positions`, `/stats`, `/settings`, dan `/trades` membaca snapshot Straddle (mode, 11 pair, pending, posisi, stats today/all, setting, log terakhir).
+- **Perintah Telegram diarahkan ke Straddle**: `/arm`, `/standby`, `/pairs`, `/session`, `/news`, `/daily`, `/maxopen`, dan `/closeall` tidak lagi mengubah engine Alpha/SMC lama.
+- `/trades` membaca history deals MT5 magic `20261207`.
+- Loop Alpha/SMC di report Telegram dihapus; Intraday tetap ditampilkan terpisah.
+- Versi **1.5.10**.
+
 ## Changelog V1.5.9
 
 - **Ukuran aplikasi turun ~55%**: exe dari ~90 MB menjadi **~40,5 MB**. Build tidak lagi membundel `pandas.tests`, `scipy`, `lxml`, `sqlalchemy`, dan dependensi opsional yang tidak dipakai runtime.

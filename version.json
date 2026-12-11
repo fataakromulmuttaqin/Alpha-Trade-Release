@@ -1,15 +1,15 @@
 {
-  "version": "1.5.9",
+  "version": "1.5.10",
   "released": "2026-12-11",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.9/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.9",
-  "sha256": "912CAE6C454821F827043AD7E634CD16A3045A9013846EFCD570DF4E114E845F",
-  "size": 40558168,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.10/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.10",
+  "sha256": "9C8A9E5A1263E04235F957CFEEA8DDED05BF27D5CF410DA05AFFAF6302637B80",
+  "size": 40567283,
   "notes": [
-    "Rilis Alpha Trade V1.5.9.",
-    "Ukuran exe turun ~55%: dari ~90 MB menjadi ~40,5 MB.",
-    "Build tidak lagi membundel pandas tests, scipy, lxml, sqlalchemy, dan dependensi opsional yang tidak dipakai runtime.",
-    "pandas core, numpy, MetaTrader5, webview, pythonnet, cryptography, Intraday, dan Straddle tetap disertakan.",
-    "Exe ramping sudah diuji: Straddle 11 pair ARMED, Intraday connected, lisensi Lifetime."
+    "Rilis Alpha Trade V1.5.10.",
+    "Report Telegram kini memakai data Straddle: status, report, posisi/pending, stats, settings, trades.",
+    "Perintah /arm, /standby, /pairs, /session, /news, /daily, /maxopen, /closeall diarahkan ke Straddle.",
+    "/trades membaca history deals MT5 magic 20261207.",
+    "Loop Alpha/SMC di report Telegram dihapus; Intraday tetap ditampilkan."
   ]
 }
