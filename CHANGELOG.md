@@ -1,5 +1,12 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.13
+
+- **Pair Straddle dikurangi**: EURGBPm dan NZDUSDm dihapus dari daftar scan. Posisi lama tetap dikelola sampai close (trailing SL), tanpa reverse/entry baru.
+- **Batas searah USD**: maksimal 2 posisi/pending searah di kelompok pair USD (EURUSD, GBPUSD, USDJPY, AUDUSD, USDCAD, XAUUSD). Bisa diubah di UI (`Max searah USD`, 0 = tanpa batas).
+- **MFE/MAE**: setiap posisi Straddle dicatat MFE/MAE dalam pips dan nominal, disimpan ke `data/straddle_mfe_mae.json`; saat close ditulis ke `data/straddle_trades.jsonl`. Ditampilkan di UI, Telegram, dan export.
+- Versi **1.5.13**.
+
 ## Changelog V1.5.12
 
 - **Fix “Straddle: belum siap”**: pending order MT5 (`TradeOrder`) tidak punya atribut `volume`; snapshot sekarang memakai `volume_current`/`volume_initial`.

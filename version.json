@@ -1,14 +1,15 @@
 {
-  "version": "1.5.12",
+  "version": "1.5.13",
   "released": "2026-12-11",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.12/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.12",
-  "sha256": "214D72ABD842E9295564831A4F3575DCF5B5DD349869D7C8763D4FA86F95B861",
-  "size": 40567265,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.13/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.13",
+  "sha256": "A97F147C4E3C9F417D263A8F131E7B0E5735C2C3686BDC1EE7C899AC04500C4B",
+  "size": 40572900,
   "notes": [
-    "Rilis Alpha Trade V1.5.12.",
-    "Fix snapshot Straddle: pending order MT5 memakai volume_current/volume_initial.",
-    "UI dan Telegram tidak lagi menampilkan 'Straddle: belum siap' saat engine ARMED.",
-    "Snapshot Straddle kembali menampilkan posisi, pending, setting, dan stats."
+    "Rilis Alpha Trade V1.5.13.",
+    "EURGBPm dan NZDUSDm dihapus dari daftar scan Straddle.",
+    "Posisi lama di pair yang dihapus tetap dikelola sampai close tanpa reverse/entry baru.",
+    "Batas maksimal 2 posisi/pending searah di kelompok USD.",
+    "MFE/MAE dicatat per posisi dan ditampilkan di UI, Telegram, dan export."
   ]
 }
