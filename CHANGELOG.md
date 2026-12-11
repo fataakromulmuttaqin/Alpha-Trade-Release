@@ -1,5 +1,12 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.14
+
+- **Fokus 2 pair**: Straddle hanya scan/arm **XAUUSDm** dan **EURUSDm**.
+- Posisi lama di pair lain tetap dikelola sampai close (trailing SL), tanpa reverse/entry baru; pending order pair lama dicabut saat startup.
+- Setting lain tetap: lot 0,01; max posisi 8; max searah USD 2; flip tanpa batas; cut berbasis volatilitas; MFE/MAE.
+- Versi **1.5.14**.
+
 ## Changelog V1.5.13
 
 - **Pair Straddle dikurangi**: EURGBPm dan NZDUSDm dihapus dari daftar scan. Posisi lama tetap dikelola sampai close (trailing SL), tanpa reverse/entry baru.

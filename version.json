@@ -1,15 +1,14 @@
 {
-  "version": "1.5.13",
+  "version": "1.5.14",
   "released": "2026-12-11",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.13/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.13",
-  "sha256": "A97F147C4E3C9F417D263A8F131E7B0E5735C2C3686BDC1EE7C899AC04500C4B",
-  "size": 40572900,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.14/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.14",
+  "sha256": "AD1F58DB331F1501EFF8F0D7713B23DAAA241F512E670662C08756E630A8138B",
+  "size": 40573976,
   "notes": [
-    "Rilis Alpha Trade V1.5.13.",
-    "EURGBPm dan NZDUSDm dihapus dari daftar scan Straddle.",
-    "Posisi lama di pair yang dihapus tetap dikelola sampai close tanpa reverse/entry baru.",
-    "Batas maksimal 2 posisi/pending searah di kelompok USD.",
-    "MFE/MAE dicatat per posisi dan ditampilkan di UI, Telegram, dan export."
+    "Rilis Alpha Trade V1.5.14.",
+    "Straddle hanya scan/arm XAUUSDm dan EURUSDm.",
+    "Posisi lama di pair lain tetap dikelola sampai close tanpa reverse/entry baru.",
+    "Setting lain tetap: max searah USD 2, flip tanpa batas, cut volatilitas, MFE/MAE."
   ]
 }
