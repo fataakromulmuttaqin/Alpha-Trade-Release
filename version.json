@@ -1,14 +1,15 @@
 {
-  "version": "1.5.15",
+  "version": "1.5.16",
   "released": "2026-12-11",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.15/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.15",
-  "sha256": "845A8BCA07C8E988CA7470AC6C6C8FE0A44E04C0DCCED271DDC28646B1E7F90B",
-  "size": 40570804,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.16/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.16",
+  "sha256": "45CE04200263E87DDD6ED629FCAF7377E0CE7DDF06322F768DA01B9F7786AF9A",
+  "size": 40582099,
   "notes": [
-    "Rilis Alpha Trade V1.5.15.",
-    "USD same-direction cap dihapus karena Straddle hanya XAUUSDm dan EURUSDm.",
-    "Setting Max searah USD dihapus dari UI/Telegram.",
-    "Guard USD cap di arming, posisi aktif, dan reverse order dihapus."
+    "Rilis Alpha Trade V1.5.16.",
+    "Telegram /stats kini menampilkan edge check: Sharpe, PSR, DSR per pair dan gabungan.",
+    "Laporan harian straddle_edge_report.py + run_edge_report.bat (Markdown/JSON, opsi Telegram).",
+    "Backtest riset GARCH(1,1) vs ATR ratio untuk XAU/EUR.",
+    "Tidak ada perubahan perilaku entry/exit Straddle live."
   ]
 }

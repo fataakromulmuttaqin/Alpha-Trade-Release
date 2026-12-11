@@ -1,5 +1,18 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.16
+
+- **`/stats` + edge check**: verdict statistik per pair dan gabungan
+  (Sharpe, PSR, DSR) memakai `quant_check.py` — implementasi stdlib dari
+  formula Bailey & Lopez de Prado (adaptasi qtmath, MIT), tanpa scipy.
+- **Laporan harian**: `straddle_edge_report.py` + `run_edge_report.bat`
+  menulis Markdown/JSON ke `data/exports/`, opsi `--telegram`.
+- **Riset**: `research/straddle_garch_vs_atr.py` — backtest GARCH(1,1) vs
+  ATR ratio pada M1 XAU/EUR, plus laporan
+  `data/exports/garch_vs_atr_20261211.md`.
+- Tidak ada perubahan perilaku entry/exit Straddle live.
+- Versi **1.5.16**.
+
 ## Changelog V1.5.15
 
 - **USD same-direction cap dihapus**: karena Straddle hanya XAUUSDm + EURUSDm, batas 2 posisi/pending searah USD tidak dipakai lagi.
