@@ -1,5 +1,13 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.8
+
+- **Setting Straddle disamakan dengan RX-78**: daftar pair default kini 11 pair (`EURUSDm, GBPUSDm, USDJPYm, GBPJPYm, EURGBPm, EURJPYm, AUDUSDm, NZDUSDm, AUDJPYm, USDCADm, XAUUSDm`).
+- `atr_symbols` hanya `XAUUSDm`, mengikuti config RX-78.
+- Parameter lain sudah sama: lot 0,01; max posisi 8; guard harian 1%; max flips 3; cooldown 10/30 menit; ADX 25; EMA gap 0,3 ATR; ATR ratio 0,9; kompresi 0,8; spread 3 pips / 0,25; max entry/jam 10; sesi auto; news on.
+- Magic Alpha Trade tetap `20261207` dan comment `AT-ST`, terpisah dari RX-78 (`777001`).
+- Versi **1.5.8**.
+
 ## Changelog V1.5.7
 
 - **Scalping hanya Straddle**: kartu Alpha Trade, SMC Confluence, dan SMC Trend dihapus dari menu Scalping. Engine lama dipaksa STANDBY dan tidak bisa di-ARM dari UI.
