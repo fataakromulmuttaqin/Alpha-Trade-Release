@@ -1,16 +1,14 @@
 {
-  "version": "1.5.5",
+  "version": "1.5.6",
   "released": "2026-12-11",
-  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.5/AlphaTrade.exe",
-  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.5",
-  "sha256": "2FA416FB7ACF4F7FC5CB442D591911F0F967C694A42662CF735860274A216468",
-  "size": 90146834,
+  "exe": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/download/v1.5.6/AlphaTrade.exe",
+  "release": "https://github.com/fataakromulmuttaqin/Alpha-Trade-Release/releases/tag/v1.5.6",
+  "sha256": "F16D6F1C49FFB5AA59C1FAACD7C419D634DE07BC731AC6E63D39BD9C6805EA62",
+  "size": 90147010,
   "notes": [
-    "Rilis Alpha Trade V1.5.5.",
-    "Engine Straddle baru di menu Scalping (port dari RX-78): BUY STOP + SELL STOP, trailing stop-reverse, lock profit, max flips, cooldown.",
-    "Filter: sesi killzone, ADX M15 >=25, EMA gap, ATR ratio, kompresi M1, spread, news, max entry/jam, max posisi, guard harian.",
-    "Demo-only, default STANDBY, magic sendiri 20261207, setting di data/straddle_prefs.json.",
-    "Kartu strategi Straddle: ARM/STANDBY, posisi, pending order, stats today/all.",
-    "Catatan: history RX-78 baru 1 hari dan negatif; engine ini eksperimen."
+    "Rilis Alpha Trade V1.5.6.",
+    "Perbaikan status lisensi di UI: lisensi LIFETIME yang valid tidak lagi tampil 'Tidak aktif'.",
+    "Bug hanya di tampilan; gate lisensi saat startup tidak berubah.",
+    "Tidak ada perubahan strategi, magic, atau format Telegram."
   ]
 }

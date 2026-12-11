@@ -1,5 +1,10 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.6
+
+- **Status lisensi di UI diperbaiki**: dashboard tidak lagi menampilkan "Tidak aktif" untuk lisensi LIFETIME yang valid. Ini bug tampilan; gate lisensi saat startup tetap sama.
+- Versi **1.5.6**.
+
 ## Changelog V1.5.5
 
 - **Engine Straddle** di menu Scalping (port RX-78): BUY STOP + SELL STOP mengapit harga, trailing stop-reverse, lock profit bertahap, max flips, cooldown.
