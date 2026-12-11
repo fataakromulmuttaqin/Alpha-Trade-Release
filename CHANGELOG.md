@@ -1,5 +1,12 @@
 # Changelog — Alpha Trade
 
+## Changelog V1.5.12
+
+- **Fix “Straddle: belum siap”**: pending order MT5 (`TradeOrder`) tidak punya atribut `volume`; snapshot sekarang memakai `volume_current`/`volume_initial`.
+- Exception tersebut sebelumnya membuat UI dan Telegram gagal membaca snapshot Straddle meskipun engine ARMED.
+- Snapshot Straddle kembali menampilkan posisi, pending, setting, dan stats.
+- Versi **1.5.12**.
+
 ## Changelog V1.5.11
 
 - **Flip Straddle tidak dibatasi**: `max_flips` dihapus; chain boleh ping-pong terus selama pair aktif dan volatilitas sehat.
